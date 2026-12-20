@@ -939,6 +939,18 @@ def render(bucket3, census, exhibitions, updates, generated_at, registry=None):
     <a href="https://github.com/feral-file/status">feral-file/status</a>
     from the data files published below; no number on it is typed by
     hand.</p>
+    <p>We mint one Ethereum contract per exhibition, with several series in
+    it. OpenSea reads the metadata of many of these works through our API,
+    which supplies a collection ID so that each series appears as its own
+    collection, and it labels works it reads this way &ldquo;Metadata:
+    Centralized&rdquo;. To check a work&rsquo;s metadata address directly,
+    read <code>tokenURI</code> on its contract with the token ID. For Grey
+    Path #1 by Satoshi Aizawa, on contract
+    <code>0x5D303A17883C442603B8afb54921d1b7DCc0C831</code>,
+    <code>tokenURI</code> returns an <code>ipfs://</code> address. 32 older
+    Ethereum contracts return HTTPS addresses through our gateway,
+    <code>ipfs.bitmark.com</code>, and removing that hostname from their
+    references is planned.</p>
   </section>
 
   <section id="archive">
