@@ -1,0 +1,24 @@
+# Token Census Summary
+
+- Tokens scanned: 5/35499 (35494 resumed as complete)
+- Rows written: 107710
+- Metadata errors: 67
+- Hosting: data_uri=199, ipfs=71813, ipfs_gateway=199
+- Gateway domains (ipfs_gateway rows): ipfs.bitmark.com=135, ipfs.feralfile.com=64
+- IPFS via ipfs.feralfile.com: ok=72012 fail=0
+- Verdicts (CSV rows): redundant=49432 independent=22580 ff_only=0 unreachable=0 unmeasured=0
+- Public fetch by gateway (CSV rows): ff-test-vnfjcdhs9234rhiuwehb.myfilebase.com=72012; fail=0 unmeasured=0
+- Public pool: 429=0 cooldowns-released=0 cooldowns-extended=0 waited=0s (throttled/budget) paced=0s (deliberate spacing)
+- Primary usage: filebase (ff-test-vnfjcdhs9234rhiuwehb.myfilebase.com): ok 19,645/850,000 req 16.0MB/912.7MB; fell back to backups for 0 rows
+- Deferred (primary could not fetch in time): refs=0 resolved-by-primary=0 resolved-by-backup=0 fail=0 unmeasured=0 still-pending=0 rows-still-deferred=0; file=/var/lib/token-health/census/token_census_20261220T162440Z.deferred.jsonl
+- Pool events: /var/lib/token-health/census/token_census_20261220T162440Z.pool_events.jsonl
+- Routing (distinct CIDs): endpoint=delegated-ipfs.dev answered=4; lookups=4 429=0 unmeasured=0
+- CDN health: ok=0 fail=0
+- Other-host health: ok=0 fail=0
+- Universe: recovered-by-refetch=0 unresolved-artworks=0 refetch-failed=0
+- Probe cache hits: 6
+- Probe retries: recovered=0 still-failed=0
+- Rate limited: retries=0 recovered=0 exhausted=0
+- ETH metadata source: chain
+- Elapsed: 9s
+- CSV: /var/lib/token-health/census/token_census_20261220T162440Z.csv
