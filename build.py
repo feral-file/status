@@ -229,12 +229,16 @@ def load_census():
     path = Path(candidates[-1])
 
     per_work = {}
+    metadata_detail = {}
+    exhibition_rows = Counter()
     reader = csv.DictReader(open(path))
     v2 = "verdict" in (reader.fieldnames or [])
     for r in reader:
-        if r["resource"] == "metadata":
-            continue
         key = (r["chain"], r["contract"], r["token_id"])
+        exhibition_rows[r["exhibition"]] += 1
+        if r["resource"] == "metadata":
+            metadata_detail[key] = r.get("detail", "")
+            continue
         st = per_work.setdefault(
             key, {"cid": 0, "fail": 0, "other": 0, "rest": 0, "ex": r["exhibition"], "verdicts": []}
         )
@@ -272,6 +276,13 @@ def load_census():
         "works": len(per_work),
         "buckets": dict(buckets),
         "per_exhibition": {k: dict(v) for k, v in per_ex.items()},
+        # For check_census_coverage: works per contract, and the tokens the
+        # checker wrote a metadata row for but no media rows.
+        "contracts": dict(Counter(k[1] for k in per_work)),
+        # Every exhibition id any row names: a token listed under two
+        # exhibitions is counted once in per_exhibition, under the first.
+        "exhibition_rows": dict(exhibition_rows),
+        "unread": {k: d for k, d in metadata_detail.items() if k not in per_work},
     }
 
 
@@ -451,6 +462,67 @@ def catalog_cell(row, key):
     if key == "depend":
         return row["dependent"] + row.get("ff_only", 0)
     return row.get(key, 0)
+
+
+def check_census_coverage(census, exhibitions):
+    """Fail the build when the census holds something the page would drop
+    without saying so. Three cases, each seen in a published census:
+
+    - an exhibition the catalog's exhibition list does not name (its works
+      would be missing from the catalog table while the tiles count them);
+    - a contract the archive manifest does not list (the manifest is the
+      signed list of what Feral File deployed, so it needs a new version);
+    - a token with a metadata row and no media rows (the checker could not
+      read it: a rate-limited or reverted tokenURI read, an id it cannot
+      parse). The page classifies a work by its media rows only, so such a
+      token is absent from every number.
+    """
+    if not census:
+        return
+    problems = []
+
+    known = {e["id"] for e in exhibitions["list"]}
+    for ex, rows in sorted(census["exhibition_rows"].items()):
+        if ex not in known:
+            problems.append(
+                f"exhibition {ex} ({rows} rows) is in the census but not in "
+                f"data/{exhibitions['file']}: add it to a newer exhibition list"
+            )
+
+    manifest_path = DATA / "archive-manifest.json"
+    if not manifest_path.exists():
+        problems.append("data/archive-manifest.json is missing, so no contract can be checked against it")
+    else:
+        manifest = json.loads(manifest_path.read_text())
+        listed = {
+            item["address"].lower()
+            for col in manifest.get("collections", [])
+            if col.get("id") == "contracts"
+            for item in col.get("items", [])
+        }
+        for contract, works in sorted(census["contracts"].items()):
+            if contract.lower() not in listed:
+                problems.append(
+                    f"contract {contract} ({works} works) is in the census but "
+                    "not in the archive manifest's contracts collection: the "
+                    "manifest needs a new version that lists it"
+                )
+
+    unread = census["unread"]
+    if unread:
+        reasons = Counter(d[:60] or "(no detail)" for d in unread.values())
+        top = "; ".join(f"{k}: {v}" for k, v in reasons.most_common(3))
+        problems.append(
+            f"{len(unread)} tokens have a metadata row and no media rows, so "
+            f"no number on the page counts them ({top}). Re-scan them, or "
+            "record the correction in ops/ and remove or measure the rows"
+        )
+
+    if problems:
+        raise SystemExit(
+            f"census {census['file']}: the page would drop these silently:\n  - "
+            + "\n  - ".join(problems)
+        )
 
 
 def catalog_rows(exhibitions, census, bucket3):
@@ -1300,6 +1372,7 @@ def main():
     bucket3 = load_bucket3()
     census = load_census()
     exhibitions = load_exhibitions()
+    check_census_coverage(census, exhibitions)
     registry = load_registry()
     updates = sorted(
         json.loads((DATA / "updates.json").read_text()),
