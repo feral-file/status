@@ -1061,7 +1061,7 @@ class CensusCheckpoint:
         if not path.exists():
             raise CensusCheckpointError(
                 f"no census checkpoint at {path}; cannot resume. "
-                "Run --census (without --census-resume) to start fresh."
+                "Run without --resume to start fresh."
             )
         try:
             with path.open("r", encoding="utf-8") as fh:
@@ -1123,7 +1123,7 @@ def compact_csv(
                     f"CSV {csv_path} header does not match the configured census "
                     "columns (own gateway / schema); the config changed since this "
                     "run started, or the CSV is a pre-2026-09 schema-1 census. "
-                    "Start a fresh --census instead of resuming."
+                    "Start a fresh census (without --resume)."
                 )
             writer.writerow(header)
             for row in reader:
@@ -1439,7 +1439,7 @@ class CensusSummary:
         out.append(f"Elapsed: {self.elapsed_sec:.0f}s")
         out.append(f"CSV: {self.csv_path}")
         if self.interrupted:
-            out.insert(0, "INTERRUPTED -- partial results; resume with --census-resume")
+            out.insert(0, "INTERRUPTED -- partial results; resume with --resume")
         return out
 
 
@@ -2434,8 +2434,8 @@ def main(argv: list[str]) -> int:
         level=logging.DEBUG if args.verbose else logging.INFO,
         format="[%(asctime)s] %(levelname)s %(name)s %(message)s",
     )
-    # urllib3 logs request paths at DEBUG, and the RPC URL's path is a key.
-    logging.getLogger("urllib3").setLevel(logging.INFO)
+    # urllib3 logs request URLs at DEBUG and WARNING; the RPC URL holds a key.
+    logging.getLogger("urllib3").setLevel(logging.ERROR)
 
     stop = threading.Event()
 
