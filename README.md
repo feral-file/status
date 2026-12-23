@@ -26,8 +26,8 @@ data/  →  build.py  →  public/
   Bitmark chain, one row per work.
 - `data/bitmark_series_media_<date>.csv` — one CDN probe per series
   (editions of a series share media files).
-- `data/census/token_census_*.csv` — output of the token-health-monitor
-  census (`agentic-workflows/token-health-monitor`, `--census` mode).
+- `data/census/token_census_*.csv` — output of the token census
+  (`tools/census/`).
   Optional: until the first census lands, buckets 1 and 2 render as
   "census in progress". Two shapes: schema 2 (2026-09 on; a `verdict`
   column per file — `redundant` / `independent` / `ff_only` /

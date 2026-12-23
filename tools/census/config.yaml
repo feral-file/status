@@ -1,0 +1,26 @@
+# Census settings. Everything not listed keeps its default in config.py, which
+# also explains each knob; a list here replaces the default list wholesale.
+#
+# No secret belongs in this file (this repository is public): it only names
+# the environment variables that hold them.
+census:
+  # Gateways Feral File does not operate. The primary is a dedicated Filebase
+  # gateway (free tier: 1M requests and 1 GB egress a month; a census uses
+  # about 20k requests and 16 MB). The backups give a second opinion when the
+  # primary answers a content failure, and carry the run while it is down.
+  # Same `operator` = same request quota. The caps were measured from prod-02
+  # on 2026-09-08/09. 4everland.io is left out: it answered 403 to everything.
+  public_gateways:
+    - host: ff-test-vnfjcdhs9234rhiuwehb.myfilebase.com
+      operator: filebase
+      tier: primary
+      auth_header_env: CENSUS_GATEWAY_AUTH_FILEBASE
+      auth_header_name: x-filebase-gateway-token
+      min_interval_ms: 200
+      read_timeout_sec: 90   # a cold, unpinned CID is fetched from the network first
+      monthly_requests: 1000000
+      monthly_egress_bytes: 1073741824
+      billing_day: 1
+    - {host: ipfs.io, operator: shipyard, tier: backup, probes_per_hour: 500}
+    - {host: dweb.link, operator: shipyard, tier: backup}
+    - {host: gateway.pinata.cloud, operator: pinata, tier: backup, probes_per_hour: 100}

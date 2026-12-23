@@ -7,7 +7,7 @@ Inputs (data/):
   bitmark_series_media_<date>.csv   per-series CDN probe results
   exhibitions_<date>.json           all published exhibitions (title, slug,
                                     start date) from the public API
-  census/token_census_*.csv         token-health-monitor census output
+  census/token_census_*.csv         token census output (tools/census)
                                     (ETH+Tezos, every edition, every file)
   updates.json                      dated changelog entries -> page + RSS
 
@@ -161,7 +161,7 @@ def load_bucket3():
     }
 
 
-# Census schema 2 (token-health-monitor, 2026-09): one verdict per file.
+# Census schema 2 (tools/census, 2026-09): one verdict per file.
 # Page state per verdict; a work takes the worst of its files.
 V2_STATE = {
     "redundant": "redundant",      # a non-Feral-File provider holds it
@@ -201,7 +201,7 @@ def public_via(cell):
 
 
 def load_census():
-    """Media-layer rollup of the token-health-monitor census, if present.
+    """Media-layer rollup of the token census, if present.
 
     The census fetches metadata via Feral File's API, so metadata rows say
     nothing about on-chain tokenURI hosting — they are EXCLUDED here. A work

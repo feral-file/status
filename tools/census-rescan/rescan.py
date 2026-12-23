@@ -3,14 +3,13 @@
 own scanner, and emit rows in the same CSV shape so the two files align.
 
   # A. tokens in --reference but missing from --target → scan, write/append
-  python3 rescan.py --monitor ~/agentic-workflows/token-health-monitor \
-                    --reference data/census/token_census_A.csv \
+  python3 rescan.py --reference data/census/token_census_A.csv \
                     --target    data/census/token_census_B.csv \
-                    [--append]  [--config token_health_config.yaml]
+                    [--append]  [--config config.yaml]
 
   # B. tokens in --target with a failed gateway probe → re-probe once; a token
   #    whose files ALL pass now has its rows replaced in --target
-  python3 rescan.py --monitor … --target data/census/token_census_B.csv --retry-failed
+  python3 rescan.py --target data/census/token_census_B.csv --retry-failed
 
 Both modes use census._TokenScanner (identical probes: metadata endpoint, the
 census's per-CID measurement, CDN/other health). Mode B is for SCHEMA-1
@@ -19,7 +18,7 @@ column) is re-probed per CID with rescan-cids.py instead -- token-level
 re-probing of `unmeasured` rows would repeat the rate-limit storm it is
 meant to fix.
 
-Mode A exists because the daemon's universe walk drops tokens held by Feral
+Mode A exists because the census's universe walk drops tokens held by Feral
 File contracts (vault / bridge); this keeps them measured rather than missing.
 Mode B exists because a public gateway can answer one HEAD with a 410 or a
 timeout and the next with 200; a single-probe failure is not evidence the
@@ -28,21 +27,19 @@ file passes on every gateway on the retry — a token that fails again keeps
 its original rows. The replaced originals are printed so the record of what
 was retried survives in the commit message / updates entry.
 
-Needs a venv with requests + PyYAML (the monitor's pinned deps). Uses the
-monitor's example config unless --config is given; the config's state paths
-are irrelevant here (no cache, no dedup, no checkpoint is touched).
+Uses the scanner in ../census; see its README for the venv and the two
+environment variables it needs. Uses ../census/config.yaml unless --config is
+given.
 """
 import argparse, csv, os, sys, tempfile, collections
 ap = argparse.ArgumentParser()
-ap.add_argument('--monitor', required=True, help='path to agentic-workflows/token-health-monitor')
 ap.add_argument('--reference'); ap.add_argument('--target', required=True)
 ap.add_argument('--config'); ap.add_argument('--append', action='store_true'); ap.add_argument('--retry-failed', action='store_true')
 a = ap.parse_args()
-sys.path.insert(0, os.path.abspath(a.monitor))
+CENSUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'census')
+sys.path.insert(0, CENSUS)
 import requests, census, config as config_module, discovery
-from config import RunMode
-cfg_path = a.config or os.path.join(a.monitor, 'token_health_config.example.yaml')
-cfg = config_module.load(cfg_path, overrides={'mode': RunMode.CENSUS, 'dry_run': True, 'verbose': False, 'sync_exhibition_id': None})
+cfg = config_module.load(a.config or os.path.join(CENSUS, 'config.yaml'))
 key = lambda r: (r['chain'], r['contract'], r['token_id'])
 tgt = list(csv.DictReader(open(a.target)))
 header = list(tgt[0].keys())
