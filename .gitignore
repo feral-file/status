@@ -26,3 +26,6 @@ ops/special-project-contracts/indexer_universe.csv.state
 ops/special-project-contracts/indexer_universe.log
 # wrangler scratch (npx wrangler runs)
 .wrangler/
+# tools/census venv
+.venv/
+.pytest_cache/

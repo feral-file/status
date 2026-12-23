@@ -13,19 +13,21 @@ already measured are skipped (a result that is still `unmeasured` is
 re-probed, latest wins). Finishes in minutes, not hours: the work is per
 CID, not per token.
 
-  python3 rescan-cids.py --monitor ~/agentic-workflows/token-health-monitor \
+  python3 rescan-cids.py \
       --target data/census/token_census_X.csv --state /tmp/rescan-cids.jsonl \
-      [--verdict unmeasured] [--config token_health_config.yaml]
+      [--verdict unmeasured] [--config config.yaml]
 
 `--verdict` may repeat (e.g. `--verdict unmeasured --verdict unreachable` to
 re-check the gaps too). Delete --state between censuses. Schema-1 CSVs are
 refused: use rescan.py for those.
+
+Uses the scanner in ../census; see its README for the venv and the two
+environment variables it needs.
 """
 import argparse, csv, json, os, stat, sys, tempfile
 from collections import Counter
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--monitor', required=True, help='path to agentic-workflows/token-health-monitor')
 ap.add_argument('--target', required=True)
 ap.add_argument('--state', required=True)
 ap.add_argument('--config')
@@ -33,15 +35,14 @@ ap.add_argument('--verdict', action='append', help='verdict(s) to re-probe (defa
 a = ap.parse_args()
 selected = set(a.verdict or ['unmeasured'])
 
-sys.path.insert(0, os.path.abspath(a.monitor))
+CENSUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'census')
+sys.path.insert(0, CENSUS)
 import requests, census, checks, config as config_module
-from config import RunMode
 
 unknown = selected - set(census.VERDICTS)
 if unknown:
     sys.exit(f'--verdict must be one of {list(census.VERDICTS)}; got {sorted(unknown)}')
-cfg_path = a.config or os.path.join(a.monitor, 'token_health_config.example.yaml')
-cfg = config_module.load(cfg_path, overrides={'mode': RunMode.CENSUS, 'dry_run': True, 'verbose': False, 'sync_exhibition_id': None})
+cfg = config_module.load(a.config or os.path.join(CENSUS, 'config.yaml'))
 if cfg.census.schema != 2:
     sys.exit('config must have census.schema: 2 for a CID-level rescan')
 
