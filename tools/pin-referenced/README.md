@@ -26,5 +26,4 @@ DB export (one CID per line after extracting the CID from each ref):
 ) TO 'referenced_refs.csv' CSV HEADER
 ```
 
-Add the CIDs the chain references but the DB does not (`census` CSV `cid` column minus the DB set) — 198 of them on 2026-08-28.
-Results of the first run: `ops/3435-hls-fix/pin_referenced_2026-08-28.csv` (73,385) and `pin_chain_only_2026-08-28.csv` (198).
+Add the CIDs the chain references but the DB does not (`census` CSV `cid` column minus the DB set) — 198 of them on 2026-08-28 (`ops/3435-hls-fix/pin_chain_only_2026-08-28.csv`).

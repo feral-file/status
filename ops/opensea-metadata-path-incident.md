@@ -106,7 +106,7 @@ request time) was. Fixed on both sides:
 - **OpenSea's**: Infinite Entropy bound to `71513905-…`, 24/24 tokens back in the
   verified collection, duplicate empty; four more collections bound to our values; 198
   tokens moved from exhibition-level buckets into their series (36 Points, Venuses).
-  Details: `ops/opensea-metadata-path/README.md` § 2026-09-04, `ryan_reply_2026-09-04.md`.
+  Details: `ops/opensea-metadata-path/README.md` § 2026-09-04.
 
 ## Current state / holds (2026-09-08)
 
@@ -154,6 +154,6 @@ CSV (`group=control:untouched, status=DelistedItem`).
   `…/opensea_delist_report.csv`
 - Goal-2 fix records: `ops/bitmark-cdn-retirement/` (result.csv = the 5,880;
   audit_2026-08-28.csv = full-contract audit incl. the 24 IE tokens)
-- Phase-2 plan + status: `ops/cdn-retirement-phase2.md`
+- Phase-2 status: `ops/cdn-retirement-phase2/STATUS.md`
 - Server metadata/collection-injection code: `feral-file-server/api/swap.go`
   (`getEthTokenMetadata`)

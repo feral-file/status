@@ -3,7 +3,7 @@
 *Measured 2026-09-08 (Brandon). Per-token dumps (indexer / Blockscout / FF API rows)
 were removed in the 2026-09-10 repo cleanup (`ops/repo-cleanup.md`); every number below
 is regenerable with the tools in `tools/` (commands under "Files"). Track opened by OpenSea's 2026-09-04 audit
-(`ops/opensea-metadata-path/ryan_reply_2026-09-04.md`): 57 collections on their side belong
+(`ops/opensea-metadata-path/README.md`): 57 collections on their side belong
 to contracts we deployed but never published as an exhibition. Two questions, one
 population: (a) does their media depend on the CDN? (b) how does their `collection_uuid`
 get pinned? This directory answers (a) in full and gives (b) its population.*

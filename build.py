@@ -639,7 +639,7 @@ def render(bucket3, census, exhibitions, updates, generated_at, registry=None):
         tile3_note = (
             f"{n(b.get('dependent', 0))} works on Ethereum and Tezos whose "
             "published media references point only at our CDN &mdash; the open "
-            "CDN-retirement phase (ops/cdn-retirement-phase2.md in the repo). "
+            "CDN-retirement phase (ops/cdn-retirement-phase2/STATUS.md in the repo). "
             f"A further {n(b.get('ff_only', 0))} are content-addressed but on "
             f"{esc(census['date'])} only our own node served them: pinned by "
             "us, held by no one else yet. Their content addresses are in the "
@@ -677,7 +677,7 @@ def render(bucket3, census, exhibitions, updates, generated_at, registry=None):
             "Works on Ethereum and Tezos whose published media references "
             "point only at our CDN. Repointing them to content-addressed "
             "copies is the open CDN-retirement phase "
-            "(ops/cdn-retirement-phase2.md in the repo). A further "
+            "(ops/cdn-retirement-phase2/STATUS.md in the repo). A further "
             f"{n(b.get('third_party', 0))} depend on a third-party platform, "
             "listed separately in the data."
         )
@@ -956,7 +956,7 @@ def render(bucket3, census, exhibitions, updates, generated_at, registry=None):
     (ops/cdn-retirement-phase2/STATUS.md). What remains is the link layer,
     which this page does not measure yet: 14,591 Ethereum tokens whose
     tokenURI still routes through a Feral File gateway host, and 199 media
-    rows whose on-chain URL names one (ops/cdn-retirement-phase2.md, phase 3,
+    rows whose on-chain URL names one (ops/cdn-retirement-phase2/STATUS.md, phase 3,
     no date set). Any exception will name the work, the reason, a responsible
     person at Feral File, and a review date.</p>{pin_para}
     <table>

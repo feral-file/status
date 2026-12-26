@@ -2,7 +2,7 @@
 
 *(formerly `tools/v2-metadata-regen`; phase-2 added the V3/V4 tools below)*
 
-Goal 2 of `ops/bitmark-cdn-retirement.md` (feral-file/feral-file#3435): every
+Bitmark CDN retirement goal 2 (feral-file/feral-file#3435; see `ops/bitmark-cdn-retirement/SUMMARY.md`): every
 already-swapped `FeralfileExhibitionV2` token whose **on-chain** metadata still
 points `animation_url` / `image` at `cdn.feralfileassets.com` (or
 `imagedelivery.net`) gets a new metadata directory whose media are `ipfs://`

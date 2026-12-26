@@ -84,9 +84,6 @@ displays). Re-check after the fix: 30/30 tokens return the expected `collection_
 
 - `collections_report.csv` — every series, all columns (verdict, derived + live API
   collection fields, OpenSea tokenUri / label / collection slug / verified, sample token)
-- `decentralized_collections.md` — handoff table for OpenSea: the 143 non-Centralized
-  series with expected `collection_name` / `collection_uuid`, contract, sample token,
-  current tokenUri and current collection
 - `opensea_handoff.csv` — **the file to send OpenSea**: 138 series (118 reading tokenURI
   directly + 20 delisted), one row each, 9 columns: status, exhibition, collection_name,
   collection_uuid, contract, current OpenSea collection slug, sample token, current
@@ -115,22 +112,20 @@ after OpenSea re-points it.
   collection. Pre-freeze snapshot: `collection_uuid_audit.csv` (280 FALLBACK / 162 FROZEN).
 - **Sent OpenSea the authoritative mapping**: `opensea_collection_mapping_2026-09-04-2.csv`
   — 440 series → 294 collections (the `-2` version drops two internal English-auction test
-  series, see `followup_to_ryan_csv_correction.md`). Cover letter:
-  `reply_to_ryan_2026-09-04.md`.
+  series).
 - **Still open server-side**: new series fall back to derivation until someone sets the
   fields — a publish-time guard in `api/swap.go` (write `collectionUUID`/`collectionName`
   on series creation, or CI check) is needed so the freeze doesn't erode. Not filed yet.
 
-## What OpenSea did / answered (`ryan_reply_2026-09-04.md`, attachment
-`opensea_ff_collections_full_2026-09-04.csv`)
+## What OpenSea confirmed / did (2026-09-04, attachment `opensea_ff_collections_full_2026-09-04.csv`)
 
 | | |
 |---|---|
 | Infinite Entropy | **fixed**: bound to `71513905-…`, 24/24 tokens back in the verified collection, duplicate empty |
 | Bound to our CSV values | 5 collections: Infinite Entropy, Study for Unsupervised, MONOPOLY SET, Peer to Peer Launch Party Exclusive, Inaugural SuperBridge Summit |
 | Regrouped | 198 tokens moved from exhibition-level groupings into their series (36 Points, Venuses included) |
-| uuid version | irrelevant to them (opaque string); what matters: one stable value per collection |
-| The 17 v5 rows | on hold, refreshes paused on them, per our ask |
+| `collection_uuid` contract | stored as an opaque string — never parsed as a UUID, never version-checked, and no format validation beyond being non-empty (v4 and v5 are equally accepted; what matters is one stable value per collection rather than per-token derivation) |
+| Non-platform class | 57 non-platform collections identified on OpenSea (17 unbound on hold with refreshes paused, 15 already bound to v5-derived values, rest unbound variants; 5 projects already forked into duplicates) |
 
 Their full picture, 410 collections (their `category` column):
 
@@ -168,6 +163,4 @@ What "done" needs:
 - `freeze_collection_fields.sql` — the two UPDATEs as applied 2026-09-04
 - `collection_uuid_audit.csv` — pre-freeze snapshot of every ETH series' effective uuid/state
 - `opensea_collection_mapping_2026-09-04-2.csv` — **authoritative mapping sent to OpenSea** (440 → 294)
-- `reply_to_ryan_2026-09-04.md`, `followup_to_ryan_csv_correction.md` — what we sent
-- `ryan_reply_2026-09-04.md` — what OpenSea answered
 - `opensea_ff_collections_full_2026-09-04.csv` — OpenSea's 410-row attachment (their view; the 57-collection class is categories 2/3/7)

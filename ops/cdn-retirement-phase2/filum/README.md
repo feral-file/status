@@ -1,7 +1,7 @@
 # filum fix — Truth `0xBb12686c360e9057be3CD031140035A705e19ceC` (V4), 128 tokens
 
-*Prepared 2026-09-08 (Brandon). Part of CDN-retirement phase 2, feral-file/feral-file#3435.
-Decision context: `ops/cdn-retirement-phase2.md` § Pending decisions (option a).
+*Prepared 2026-09-08 (Brandon). Part of CDN-retirement phase 2, feral-file/feral-file#3435
+(`ops/cdn-retirement-phase2/STATUS.md`).
 **CLOSED 2026-09-08**: steps 1–3 done (pinned, render-checked, DB measured), step 5 applied
 (896 `ipfs_cid` swaps, overlay kept), step 4 (the owner tx) landed the same day — `tokenURI`
 on chain returns `ipfs://QmZTed…/<id>` (verified 2026-09-08; re-read 2026-09-10 via
@@ -100,8 +100,8 @@ are reversible prep and can run before it; step 4 (the chain tx) waits for it.
    tx). Rollback, should it ever be wanted: `setTokenBaseURI` back to `ipfs://QmQjzv…/` and
    regenerate the align SQL with the dirs swapped in `cids.csv` (same WHERE-pinned shape).
    Original instruction: copy `v4-base-uri.config.example.json` (this directory)
-   → `tools/update-token-uri/v4-base-uri.config.json`, then `preflight` → `tx` → vault sign → `broadcast`, exactly as
-   `RUNBOOK-crystalline-base-uri.md` (same owner `0x1d05cf6c…`, same tool, ~50k gas).
+   → `tools/update-token-uri/v4-base-uri.config.json`, then `preflight` → `tx` → vault sign → `broadcast`
+   via `tools/update-token-uri/v4-base-uri.mjs` (same owner `0x1d05cf6c…`, ~50k gas).
 5. **DB align — APPLIED 2026-09-08** (896 × UPDATE 1, a few hours before the tx landed: a
    deliberate, short DB-leads-chain window, harmless because the 768 non-filum docs are
    byte-identical and the 128 filum docs' only change is masked by the kept overlay; closed

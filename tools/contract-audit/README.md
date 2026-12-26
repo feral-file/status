@@ -2,7 +2,7 @@
 
 *(formerly `tools/phase2-step0`)*
 
-Step 0 of `ops/cdn-retirement-phase2.md`. Two scripts, run in order:
+Step 0 of CDN retirement phase 2 (`ops/cdn-retirement-phase2/STATUS.md`). Two scripts, run in order:
 
 ## Tokens no census lists: enumerate-tokens.py + cdn-units.py (2026-10-05)
 

@@ -54,8 +54,8 @@ the only basis for the unpin phase); `step3/updates_0x*.csv` (2,341 old→new do
 `step3/staging_roots.csv`, `VERIFICATION.md`, `verify_v3.csv`, `regen_failures.csv`
 (receipts); `step2/export-*.sql` (tools, not data); `step2/reference-fix-dirlisting.sql`
 (182-row repair decision record); `opensea_delist_report.csv` (final scan of an open
-incident); `ops/opensea-metadata-path/*` (incident open); `RUNBOOK-crystalline-base-uri.md`
-(tx was pending); `tools/update-token-uri/v4-base-uri.config.json` (live, gitignored,
+incident); `ops/opensea-metadata-path/*` (incident open); the crystalline base-URI runbook
+(tx was pending; removed after landing); `tools/update-token-uri/v4-base-uri.config.json` (live, gitignored,
 holds a vault account id — never committed, kept only until the tx landed).
 
 ### 2026-09-10 — branch `tools/phase2-step0` before merge
