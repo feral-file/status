@@ -168,8 +168,9 @@ Updating later (a revision):
    compared byte-for-byte against `data/archive-manifest.json`. A 200 proves
    the blocks are on the node, not that they are pinned: the gateway serves
    anything in the blockstore, and prod-02 runs without automatic GC, so an
-   unpinned block keeps answering 200. The pin check is
-   `ipfs pin ls --type=recursive <cid>` through the tunnel.
+   unpinned block keeps answering 200. **Never run `ipfs repo gc` on prod-02**
+   (a 200 gateway response does not prove blocks would survive GC). The pin
+   check is `ipfs pin ls --type=recursive <cid>` through the tunnel.
 4. Safe Transaction Builder → `setManifest(<cid>)`, two signatures. A
    ready-to-load batch file per revision lives beside the contract
    (`contracts/setManifest-<date>.safe-tx.json`, raw calldata next to it).

@@ -32,7 +32,7 @@ Replacement media (all pinned on prod-02, resolving on ipfs.io):
 - [x] 3 MP4s pinned (prod-02 + DHT); Rewilded reuses the pre-existing `QmV6a8…`
 - [x] 50 ETH metadata dirs pinned; `updateArtworkEditionIPFSCid` executed for all 50 (`tools/update-token-uri check` → 50/50)
 - [x] 142 Tezos JSONs pinned; `update_edition_metadata` executed by trustee `tz1fcVFFVujFmnDsWEV1nhGukJTkgXtDKZmm`, 1 trial + 8 batches, 11:44–11:55 UTC (`tools/update-tezos-metadata check` → 142/142)
-- [x] DB: `tools/db-sql/hls-fix.sql` applied (ipfs_reference ×3, preview_mime_type, swaps.ipfs_cid ×50, artworks.metadata.ipfs_cid ×142)
+- [x] DB: `ops/3435-hls-fix/db/hls-fix.sql` applied (ipfs_reference ×3, preview_mime_type, swaps.ipfs_cid ×50, artworks.metadata.ipfs_cid ×142)
 - [x] census 2026-08-25 on prod-02; page rebuilt (gateway-gap 184 → 0)
 - [x] prod-02 volume 1000 GB / StorageMax 900 GB (ff-deploy#27); 215 Bitmark-era series mirrored from ff-pin-1 (verify 215/215)
 - [x] every DB- and chain-referenced CID pinned on prod-02 (73,385 + 198; 74,311 recursive pins) — they had been unpinned cache
