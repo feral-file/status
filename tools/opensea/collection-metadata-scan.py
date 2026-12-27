@@ -45,7 +45,7 @@ series). Re-run with --refresh to re-query everything.
   python3 tools/opensea/collection-metadata-scan.py \
       --state ops/opensea-metadata-path/scan_state.jsonl \
       --out   ops/opensea-metadata-path/collections_report.csv \
-      --md    ops/opensea-metadata-path/decentralized_collections.md
+      --md    <optional-output.md>
 """
 import argparse, csv, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter

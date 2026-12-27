@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """filum (Truth 0xBb12686c…, V4, 128 tokens): build the permanent fix locally, with proof.
 
-Problem (ops/cdn-retirement-phase2.md § Pending decisions): the on-chain docs already
+Problem (ops/cdn-retirement-phase2/STATUS.md): the on-chain docs already
 point animation_url at an IPFS artwork dir, but the served version is a CDN copy behind
 the per-artwork `alternativePreviewURI` overlay, and the ONLY difference is 7
 `crossorigin="anonymous"` attributes in index.html (load-bearing for WebGL readPixels).

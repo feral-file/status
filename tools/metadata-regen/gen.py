@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate replacement metadata directories for V2 tokens whose on-chain
-metadata points at non-IPFS media (goal 2 of ops/bitmark-cdn-retirement.md).
+metadata points at non-IPFS media (Bitmark CDN retirement goal 2; ops/bitmark-cdn-retirement/SUMMARY.md).
 
   python3 gen.py --audit audit.csv --export export.csv [--contract 0x…] [--out dirs]
 

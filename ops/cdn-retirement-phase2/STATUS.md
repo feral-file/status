@@ -1,8 +1,7 @@
 # Phase-2 status — pipeline CLOSED for every platform-minted token; close-out census PUBLISHED 2026-09-09 (CDN-dependent works 11,389 → 0)
 
 *Updated 2026-10-07 (item 11 added; otherwise the 2026-09-10 state). Owner: Brandon.
-Plan + history: `ops/cdn-retirement-phase2.md`. OpenSea incident + collection
-freeze (read BEFORE touching anything OpenSea-facing):
+OpenSea incident + collection freeze (read BEFORE touching anything OpenSea-facing):
 `ops/opensea-metadata-path-incident.md`, `ops/opensea-metadata-path/README.md`.
 Intermediates referenced below were removed in the 2026-09-04 repo cleanup
 (`ops/repo-cleanup.md`); their conclusions are recorded here, and
@@ -72,7 +71,7 @@ their OpenSea `collection_uuid` gets pinned (57 collections on OpenSea's side).
   `tokenURI` on `0xBE0A4E26a156B2a60cF515E86b3Df9756DEE1952` through a public
   RPC: it returns `ipfs://QmNP6RC7…/<tokenId>`. The DB-leads-chain exception
   is closed; DB and chain agree. Broadcast was done by the owner-key holder
-  per `RUNBOOK-crystalline-base-uri.md`; the tx hash is not recorded here
+  via `tools/update-token-uri/v4-base-uri.mjs`; the tx hash is not recorded here
   (the chain is the receipt — look up the contract's latest owner tx if it is
   ever needed).
 

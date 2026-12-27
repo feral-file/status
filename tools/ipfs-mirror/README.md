@@ -2,7 +2,7 @@
 
 *(formerly `tools/phase2-step1`, built for CDN-retirement phase 2)*
 
-Step 1 of `ops/cdn-retirement-phase2.md`: get the ~104 CDN pin units
+Step 1 of CDN retirement phase 2 (`ops/cdn-retirement-phase2/STATUS.md`): get the ~104 CDN pin units
 (61 directories + 43 bare shared-thumbnail files, from step 0's
 `cdn_dirs.csv`) onto prod-02 as pinned, verified IPFS content. Both scripts
 are operator-run (origin-bucket credentials + the prod-02 tunnel).

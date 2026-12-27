@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Phase-2 Step 0a: rebuild the population from a fresh census (offline).
 
-Implements ops/cdn-retirement-phase2.md "The plan" step 0: the population is
+Implements CDN retirement phase 2 step 0 (ops/cdn-retirement-phase2/STATUS.md): the population is
 every ETH token with at least one media row pointing at the CDN hosts
 (`cdn.feralfileassets.com` / `imagedelivery.net` — the doc's narrow fix rule;
 `aesthetic.computer` and other third-party hosts are recorded separately,
@@ -39,7 +39,7 @@ EXCLUDED_CONTRACTS = {
     # sees aesthetic.computer via the API alternativePreviewURI overlay.
     '0x9294c5787f5bc7462e991fe8b6feac75f433ac39': 'ten-whistlegraphs: overlay artifact, product decision',
 }
-# From ops/cdn-retirement-phase2.md (2026-09-01). A contract in the fresh
+# From CDN retirement phase 2 (2026-09-01, ops/cdn-retirement-phase2/STATUS.md). A contract in the fresh
 # census but not here is flagged UNKNOWN — verify before running anything.
 VERSIONS = {
     '0xbe0a4e26a156b2a60cf515e86b3df9756dee1952': ('V4_2', 'crystalline work'),

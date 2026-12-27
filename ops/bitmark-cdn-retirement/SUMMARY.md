@@ -1,6 +1,6 @@
 # Goal 2 — 5,880 migrated Bitmark-era V2 tokens moved from CDN to `ipfs://` (done 2026-09-01)
 
-Execution record for goal 2 of `ops/bitmark-cdn-retirement.md` (feral-file/feral-file#3435):
+Execution record for Bitmark CDN retirement goal 2 (feral-file/feral-file#3435):
 every already-swapped Ethereum token whose **on-chain** metadata still pointed
 `animation_url` / `image` at `cdn.feralfileassets.com` / `imagedelivery.net` now points at
 `ipfs://` CIDs from `ipfs_reference`. Tools: `tools/metadata-regen/` (+ `tools/update-token-uri`).
