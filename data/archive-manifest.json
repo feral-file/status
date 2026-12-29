@@ -3,13 +3,13 @@
   "description": "Copies of the artworks and records Feral File preserves, and the contracts Feral File deployed. Each copy has a content identifier (CID), an address made from its files' contents, which IPFS software uses to check that what it downloads matches; each contract is listed by its address. Anyone can keep a copy by pinning a CID, and every independent copy helps preserve the works. Published by Feral File; the Feral File Archive Registry on Ethereum records which version of this document is current.",
   "schema_version": 1,
   "site": "https://feralfile.com/archive",
-  "data_as_of": "2026-11-15T00:00:00Z",
+  "data_as_of": "2026-12-29T00:00:00Z",
   "registry": {
     "chain": "eip155:1",
     "address": "0x9aF574cafe2C14161DEC1eAC11F7F2c281fCa34e",
     "runtime_code_hash": "0x34c949097393ef69b6cdea3452634b9b0953f15c93cc71bab6ffe6dde5e87d28"
   },
-  "previous_manifest": "bafkreihf3f3noournpkzz2ngnrb6hqg35pbm66dtofzmpktswhtvikbjqm",
+  "previous_manifest": "bafkreidqfe6zjz5e74m7rrhxumqiayxc4wk5a2ketmoh7ai7ixtioaqk7q",
   "collections": [
     {
       "id": "bitmark-era-series",
@@ -3758,6 +3758,264 @@
           "label": "Feral File TzSafe (2-of-3 multisig vault)",
           "deployed": "2026-07-14",
           "deployer": "tz1af6xXFXVZnttqpVjnwFdza6g8LKUiT25K"
+        }
+      ]
+    },
+    {
+      "id": "sale-records",
+      "description": "Reconstructed records of what works sold for through Feral File in sales that no blockchain recorded: for each sale its price, time, buyer and seller, and the transaction that moved each edition. Each CID holds one exhibition's file, which states how it was reconstructed and what is missing.",
+      "items": [
+        {
+          "exhibition": "bloomcore-wqy",
+          "label": "BLOOMCORE: sale record",
+          "cid": "bafkreidrfehgurqc43cp64urjl2tla2oyn4n3fyezvzuc66zhrfmvwjxwq",
+          "bytes": 14010,
+          "files": 1
+        },
+        {
+          "exhibition": "boom-town-frt",
+          "label": "BOOM TOWN: sale record",
+          "cid": "bafkreihnnbag3n7j3btqc47fs6arzgw2za4hedqcepyovvygtvfp25plte",
+          "bytes": 148632,
+          "files": 1
+        },
+        {
+          "exhibition": "boom-town-fyu",
+          "label": "BOOM TOWN: sale record",
+          "cid": "bafkreibdumxvhc7micexzaiaimfvijpvzgtpd6jbvoazutu27sxd5ogmie",
+          "bytes": 5619,
+          "files": 1
+        },
+        {
+          "exhibition": "chain-reaction-tan",
+          "label": "Chain Reaction: sale record",
+          "cid": "bafkreiadouqa6t5rdundvn5zhpc7kmuav6fke5pg7m5mansdsdxa26cwra",
+          "bytes": 200648,
+          "files": 1
+        },
+        {
+          "exhibition": "colors-of-noise-gwo",
+          "label": "COLORS OF NOISE: sale record",
+          "cid": "bafkreiezgegmpxec4ovseem6rgyw4wnwkoykbp6s2t43eau373kvdki6oy",
+          "bytes": 45834,
+          "files": 1
+        },
+        {
+          "exhibition": "doppelganger-jgz",
+          "label": "Doppelganger: sale record",
+          "cid": "bafkreicooczj2heyw7u7jewywl7ehx5r37uf5bsoqzjinwtt6wbw4gifga",
+          "bytes": 97052,
+          "files": 1
+        },
+        {
+          "exhibition": "ecotone-swo",
+          "label": "Ecotone: sale record",
+          "cid": "bafkreih5hyh36zl77fwpdbn62zxxhjefwvkjidnxkfiw6whetgcus3qcaa",
+          "bytes": 78077,
+          "files": 1
+        },
+        {
+          "exhibition": "feralverse-1qa",
+          "label": "FeralVerse: sale record",
+          "cid": "bafkreib3klsfzbrv4skx7idczpqlnoobafcgcize3g7wepgn23qahcfnna",
+          "bytes": 152712,
+          "files": 1
+        },
+        {
+          "exhibition": "field-guide-sss",
+          "label": "Field Guide: sale record",
+          "cid": "bafybeic7hk2rtazfbkpiefgymqzux2mizgli3xlqc3qrhwiuhhbkul5b4u",
+          "bytes": 574183,
+          "files": 1
+        },
+        {
+          "exhibition": "for-your-eyes-only-qpg",
+          "label": "For Your Eyes Only: sale record",
+          "cid": "bafybeihp6vnvc6xkovvje62gh7u2me47jmfghxdles7a7mc2p4tj7ibiqq",
+          "bytes": 537849,
+          "files": 1
+        },
+        {
+          "exhibition": "fragments-of-a-hologram-rose-liz",
+          "label": "Fragments of a Hologram Rose: sale record",
+          "cid": "bafybeifv5tiqqm5je6jpv5d2qoaxgvwvab22vd33gethjgj4nen2xgyctm",
+          "bytes": 576285,
+          "files": 1
+        },
+        {
+          "exhibition": "gamma-mev",
+          "label": "gämma: sale record",
+          "cid": "bafkreigozoeje5gbklwjmz7bqycvd3oqh7f56gx5omkxamr3qkxq7wpsfy",
+          "bytes": 36286,
+          "files": 1
+        },
+        {
+          "exhibition": "graph-eg6",
+          "label": "–GRAPH: sale record",
+          "cid": "bafkreiaalhpred624rhjxwkzxqwzo5wv4elv5ilkebsxpczuk4l6h3vk3a",
+          "bytes": 95811,
+          "files": 1
+        },
+        {
+          "exhibition": "gray-matter-dn1",
+          "label": "Gray Matter: sale record",
+          "cid": "bafkreicjp5fiduo4nz26kxqanbp2nfmtpvkmwpfpfnrhcnspuyg3twp22a",
+          "bytes": 33803,
+          "files": 1
+        },
+        {
+          "exhibition": "han-riverside-9tn",
+          "label": "Han Riverside: sale record",
+          "cid": "bafkreigizvp2uvnuyrch33qpbjvtybyrh6ekkzjkw2bwu5s4bg2drrm6tq",
+          "bytes": 10778,
+          "files": 1
+        },
+        {
+          "exhibition": "harbingers-vgb",
+          "label": "Harbingers: sale record",
+          "cid": "bafkreiesp3ahwp5npp3jsj4p4hsu5esyiiypfqanycoxza2f7htplj4w5i",
+          "bytes": 163508,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "label": "I KNOW – On the aesthetic of truth: sale record",
+          "cid": "bafkreiexpkdae2mm4dmneqlepolth3wtld34b7rr7ripk3huahwe2olke4",
+          "bytes": 51880,
+          "files": 1
+        },
+        {
+          "exhibition": "in-visible-419",
+          "label": "In/Visible: sale record",
+          "cid": "bafkreigdcx6rowsoz6uleqqrjftpfafnnffykxd2buahs77adzilqa72ei",
+          "bytes": 122918,
+          "files": 1
+        },
+        {
+          "exhibition": "infinite-entropy-xhj",
+          "label": "Infinite Entropy: sale record",
+          "cid": "bafkreiat23pmrmra3ql7rpkvhp7qwv6xguac4a4ldkyrf6nyq77un2w6ou",
+          "bytes": 34996,
+          "files": 1
+        },
+        {
+          "exhibition": "instructions-follow-f1c",
+          "label": "Instructions Follow: sale record",
+          "cid": "bafybeigurcjtggsmexlfp6dzx3igqysqupdnlnouafo6wucwfzmmcjkpbq",
+          "bytes": 501589,
+          "files": 1
+        },
+        {
+          "exhibition": "leemullican-pcx-ff8",
+          "label": "LeeMullican.PCX: sale record",
+          "cid": "bafkreietybx6alel7klnjmoh67dcmzdqwlej53efv4b3yeyoie3jxxlxdy",
+          "bytes": 138658,
+          "files": 1
+        },
+        {
+          "exhibition": "material-wonderland-ufx",
+          "label": "Material Wonderland: sale record",
+          "cid": "bafkreihlngswxow2zqdf5jvriz37uxqhyehcmket27swpkdumkzh4fkryu",
+          "bytes": 81197,
+          "files": 1
+        },
+        {
+          "exhibition": "on-screen-presence-kpb",
+          "label": "On Screen Presence: sale record",
+          "cid": "bafkreia4gyutf3eewghgkaoletl2oeqct5d5d3tfnszypjdft2lkh3dxaq",
+          "bytes": 253697,
+          "files": 1
+        },
+        {
+          "exhibition": "p1x3l-n36",
+          "label": "P1×3L: sale record",
+          "cid": "bafkreichisuxht7fdvykcgsrmltfl4bgztxuq63d3amzeuqlaricjylk6u",
+          "bytes": 224896,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "label": "Peer to Peer: sale record",
+          "cid": "bafybeidazl2uvjcxjuqgldj4zvr7f3zjtus76kcq7qkm4alsesyuloavfm",
+          "bytes": 589927,
+          "files": 1
+        },
+        {
+          "exhibition": "polyarrythmia-dbb",
+          "label": "Polyarrythmia: sale record",
+          "cid": "bafybeibfu4zazdacfifi2su3g5d7o2uudowdo3bnh3fjbtgqhog6ixy4hq",
+          "bytes": 434734,
+          "files": 1
+        },
+        {
+          "exhibition": "primordium-i8m",
+          "label": "Primordium: sale record",
+          "cid": "bafkreiha3fkwmlumydyhkgf5fbebyx2tmv56tgtexzyntcxhmzd6grdbwm",
+          "bytes": 116912,
+          "files": 1
+        },
+        {
+          "exhibition": "reflections-in-the-water-9ov",
+          "label": "Reflections in the Water: sale record",
+          "cid": "bafybeihcc62jki4e7uuflp3n6nfq7u3wdlezqagp6oarosz4iw6ieco4ry",
+          "bytes": 649154,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "label": "Simulation Sketchbook: Works in Process: sale record",
+          "cid": "bafybeibdt4gqrq755ydlw576nsfxs2hk66tletotcn6rgdstwwz2waiety",
+          "bytes": 409939,
+          "files": 1
+        },
+        {
+          "exhibition": "smooth-f3y",
+          "label": "Smooth: sale record",
+          "cid": "bafkreiaosjwtnfjpnia4odkumdgzbvxdcvo5bfezpg2cuj6aumbr2ekf6y",
+          "bytes": 16291,
+          "files": 1
+        },
+        {
+          "exhibition": "social-codes-pcl",
+          "label": "Social Codes: sale record",
+          "cid": "bafybeifkcposiqhccsnbqoaxg54xcpnoxjgtpuz4fxigtlfrt2uiv22jhy",
+          "bytes": 454284,
+          "files": 1
+        },
+        {
+          "exhibition": "ten-whistlegraphs-thv",
+          "label": "Ten Whistlegraphs: sale record",
+          "cid": "bafkreiemjmdujo2f5gmfoaruwikh3bcqpfklo6rigqeus7he5gyc4tkdxe",
+          "bytes": 37016,
+          "files": 1
+        },
+        {
+          "exhibition": "the-bardo-unpacking-the-real-a2j",
+          "label": "The Bardo: Unpacking the Real: sale record",
+          "cid": "bafybeicpqt3sq2ms2qgsiw4gwcw2t2a5emgwumiestrh6gheylkk6m3rmq",
+          "bytes": 795817,
+          "files": 1
+        },
+        {
+          "exhibition": "the-long-cut-bqv",
+          "label": "The Long Cut: sale record",
+          "cid": "bafybeicfkvpag7spzv46r4ic7bkfczrtjlzidpjj5ya5vnx2oq6v2umas4",
+          "bytes": 325384,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "label": "Unsupervised: sale record",
+          "cid": "bafybeic72lyxkl5l56u3zqbbh5xf54wftrb4xrkmq353m57givbxbapndy",
+          "bytes": 6041062,
+          "files": 1
+        },
+        {
+          "exhibition": "wetware-tkl",
+          "label": "WETWARE: sale record",
+          "cid": "bafkreibszt44odz5mrzbdwrmoyxtmdgya6ua2eddprfmzas2g3f6nkxtcy",
+          "bytes": 87441,
+          "files": 1
         }
       ]
     }
