@@ -52,8 +52,10 @@ def main() -> None:
     out.write_text(json.dumps({
         "as_of": date,
         "note": (f"DRAFT for version 5. Collections of {previous.name} unchanged, plus sale-records "
-                 f"({len(items)} files, feral-file/feral-file#3568). The sale-record CIDs were computed locally and the "
-                 "files are NOT pinned yet. Version 5 also waits for the partner and event editions "
+                 f"({len(items)} files, feral-file/feral-file#3568). The sale-record files were pinned on the "
+                 "archival node (prod-02) on 2026-12-29: each returned the CID listed here, read back byte for "
+                 "byte, and was fetched again through ipfs.feralfile.com. They are not yet on a second node. "
+                 "Version 5 still waits for the partner and event editions "
                  "(feral-file/feral-file#3565, #3614). Do not sign a manifest built from this file."),
         "collections": collections,
     }, indent=1, ensure_ascii=False) + "\n")
