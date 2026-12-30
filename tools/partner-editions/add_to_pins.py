@@ -72,7 +72,7 @@ def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     source, date = Path(sys.argv[1]), sys.argv[2]
-    previous = sorted(p for p in DATA.glob("archive_pins_*.json") if p.name < f"archive_pins_{date}.json")[-1]
+    previous = sorted(p for p in DATA.glob("archive_pins_*.json") if p.name <= f"archive_pins_{date}.json")[-1]
     pins = json.loads(previous.read_text())
     items = [item(e, source) for e in json.loads((HERE / "issuers.json").read_text())["series"]]
     collections = [c for c in pins["collections"] if c["id"] != ID]
@@ -80,12 +80,14 @@ def main() -> None:
     out = DATA / f"archive_pins_{date}.json"
     out.write_text(json.dumps({
         "as_of": date,
-        "note": (f"DRAFT for version 5. Collections of {previous.name} unchanged, plus {ID} "
-                 f"({len(items)} signed playlists, {sum(i['editions'] for i in items)} editions, "
-                 "feral-file/feral-file#3565). The playlists were published to the feed and pinned on the "
-                 "archival node (prod-02) on 2026-12-30: each returned the CID listed here, read back byte for "
-                 "byte, and was fetched again through ipfs.feralfile.com. Neither they nor the sale-record files "
-                 "are on a second node yet. Do not sign a manifest built from this file until they are."),
+        "note": ("DRAFT for version 5. Version 4's collections unchanged, plus sale-records "
+                 "(feral-file/feral-file#3568), partner-and-event-editions and exhibition-annexes "
+                 "(feral-file/feral-file#3565) and aorist-completions (feral-file/feral-file#3614). The "
+                 "sale-record files were pinned on the archival node (prod-02) on 2026-12-29 and the signed "
+                 "playlists on 2026-12-30: each returned the CID listed here, read back byte for byte, and was "
+                 "fetched again through ipfs.feralfile.com. The aorist-completions CIDs were already pinned "
+                 "there (checked with pin ls on 2026-12-30). None of these is on a second node yet. Do not "
+                 "sign a manifest built from this file until they are."),
         "collections": collections,
     }, indent=1, ensure_ascii=False) + "\n")
     print(out, len(items), "playlists,", sum(i["editions"] for i in items), "editions,", sum(i["bytes"] for i in items), "bytes")

@@ -593,7 +593,10 @@ SALE_RECORD_TEXT = (
 PARTNER_EDITIONS_TEXT = (
     " It holds, too, ten series Feral File minted for partners and events, in "
     "exhibitions that never had a page on feralfile.com: each as a playlist "
-    "signed by Feral File that lists every edition with its token and its media."
+    "signed by Feral File that lists every edition with its token and its media. "
+    "The signed playlists of four exhibitions and of their sections are listed "
+    "as well, so the record of which mementos, catalogs and burn editions "
+    "belong to which exhibition does not depend on feralfile.com."
 )
 
 

@@ -37,7 +37,7 @@ def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     source, date = Path(sys.argv[1]), sys.argv[2]
-    previous = sorted(p for p in DATA.glob("archive_pins_*.json") if p.name < f"archive_pins_{date}.json")[-1]
+    previous = sorted(p for p in DATA.glob("archive_pins_*.json") if p.name <= f"archive_pins_{date}.json")[-1]
     pins = json.loads(previous.read_text())
     items = []
     for entry in sorted(json.loads((source / "index.json").read_text()), key=lambda e: e["slug"]):

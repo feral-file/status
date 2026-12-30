@@ -4154,6 +4154,198 @@
           "files": 1
         }
       ]
+    },
+    {
+      "id": "exhibition-annexes",
+      "description": "Editions Feral File minted around one of its own exhibitions, such as mementos, catalogs and the works given for burned editions, shown as sections of that exhibition's page. Each CID holds one DP-1 playlist signed by Feral File: an exhibition's own playlist, which names its sections, or one section's playlist, which names its series. A section's entry names its exhibition's playlist as `parent`.",
+      "items": [
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "exhibition",
+          "label": "Unsupervised",
+          "playlist_id": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 13,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "signed_at": "2026-12-22T04:47:59Z",
+          "cid": "bafkreidcgf2sryt4blkjipah3mqda2dlffkkvca4lk6gw5dx6fxpfwzuyu",
+          "bytes": 56136,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "burn",
+          "label": "Unsupervised: Burn",
+          "playlist_id": "47974201-e54a-4036-a9db-2d7605cdfdc6",
+          "parent": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 3,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/47974201-e54a-4036-a9db-2d7605cdfdc6",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreidwtwtvk7gv7xauhxcucag4wuhxnr5frk3v5kuoov4cjqyqnn34pq",
+          "bytes": 13847,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "mementos",
+          "label": "Unsupervised: Mementos",
+          "playlist_id": "f3c5f80b-356e-4efc-914c-c1a91d8f90fd",
+          "parent": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 7,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/f3c5f80b-356e-4efc-914c-c1a91d8f90fd",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreibxzv55e3hnx4e7cpikxj7l6o3ivmyxowhldrzqxrr5nfqcdlmfgq",
+          "bytes": 29272,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "kind": "exhibition",
+          "label": "Simulation Sketchbook: Works in Process",
+          "playlist_id": "51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "series": 11,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "signed_at": "2026-12-22T04:48:00Z",
+          "cid": "bafkreiflvurwttzogxjoq23wwxjmnonydk6sgv64bet2vb5iswjvizxlsm",
+          "bytes": 47137,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "kind": "catalog",
+          "label": "Simulation Sketchbook: Works in Process: Catalog",
+          "playlist_id": "62e07217-10d7-4f1f-92dc-c3e7e40ae236",
+          "parent": "51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/62e07217-10d7-4f1f-92dc-c3e7e40ae236",
+          "signed_at": "2026-12-23T08:24:16Z",
+          "cid": "bafkreicivhv75jwiy2sz5saw2ajzbg6ihpcs42it2bmy237iifjyiitz54",
+          "bytes": 5293,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "exhibition",
+          "label": "Peer to Peer",
+          "playlist_id": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 16,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "signed_at": "2026-12-22T04:48:00Z",
+          "cid": "bafkreicmxlohtpxh4t2ea3r5njx5tiaycaewfp4cjafqvutqyfedjna5c4",
+          "bytes": 102873,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "catalog",
+          "label": "Peer to Peer: Catalog",
+          "playlist_id": "254a6855-2e53-4a6d-944c-741e56fd0a40",
+          "parent": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/254a6855-2e53-4a6d-944c-741e56fd0a40",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreifbyj4x76wf4psun6f34nx65viqpk6av3txtwzodpic4uz5juuqlu",
+          "bytes": 6295,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "launch-party",
+          "label": "Peer to Peer: Launch Party",
+          "playlist_id": "4e6cb32f-68b8-4d0e-bbae-ca54a03bf636",
+          "parent": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/4e6cb32f-68b8-4d0e-bbae-ca54a03bf636",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreigeh24urlzdwizul7wymh24ojaejgjf6ake7phsuddfmj4l2g3jga",
+          "bytes": 6844,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "kind": "exhibition",
+          "label": "I KNOW – On the aesthetic of truth",
+          "playlist_id": "c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "series": 10,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "signed_at": "2026-12-22T04:48:01Z",
+          "cid": "bafkreibcfunkcx6kdejgcj6bgvupqn55g2zqvpvsc4nerjs35ff5vmm4ca",
+          "bytes": 39671,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "kind": "memento",
+          "label": "I KNOW – On the aesthetic of truth: Memento",
+          "playlist_id": "2c4fed99-ad39-4051-845d-f976e268fb85",
+          "parent": "c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/2c4fed99-ad39-4051-845d-f976e268fb85",
+          "signed_at": "2026-12-23T08:24:16Z",
+          "cid": "bafkreifjr3i5rxm22fb34pttgpigk52jl7erjku7w7nmxh2d34qavombbq",
+          "bytes": 6136,
+          "files": 1
+        }
+      ]
+    },
+    {
+      "id": "aorist-completions",
+      "description": "The media and metadata of three works by Andrés Reisinger that Feral File minted on Ethereum in October 2024 at the artist's request, completing two releases Aorist began: Garden of Impatience, Take Over Miami and Take Over Madrid. Each CID holds one part of one work, named in its label.",
+      "items": [
+        {
+          "label": "Garden of Impatience: metadata",
+          "cid": "QmRNbt9MnEsHFszM28wWu89GAHRhqi62P6GE8nsz77hib3",
+          "bytes": 2112,
+          "files": 1
+        },
+        {
+          "label": "Garden of Impatience: video",
+          "cid": "QmXwTwAdtzxCMc8ZRVkLHfcmbTetQba2yUqXX41CrXYVP3",
+          "bytes": 154815167,
+          "files": 1
+        },
+        {
+          "label": "Garden of Impatience: still",
+          "cid": "QmT5TJNaSPffmPq4oJFXTTYSyJHgUZPDMEuttX5WaQMD7w",
+          "bytes": 4366807,
+          "files": 1
+        },
+        {
+          "label": "Take Over Miami: files",
+          "cid": "QmUzAtuuR8iKm3GdHnFTSn6tVww8Hgd9YtUuLCe52VGThT",
+          "bytes": 3298620256,
+          "files": 28
+        },
+        {
+          "label": "Take Over Miami: previews",
+          "cid": "QmZC5UQs8ixf2qv4UpSTjpD8RWNkGC1yHHjjUVtvof6JSM",
+          "bytes": 125366135,
+          "files": 28
+        },
+        {
+          "label": "Take Over Miami: metadata",
+          "cid": "QmZrCP6F96JBz1xcwCh1vbwZgDLS5DRiQmV1UQ9wLWBqQM",
+          "bytes": 53170,
+          "files": 28
+        },
+        {
+          "label": "Take Over Madrid: files",
+          "cid": "QmQuzaBAjE3ZsMcAXrmc1MzdbcXrerBVbmTSQmEstvXt7a",
+          "bytes": 807867880,
+          "files": 7
+        },
+        {
+          "label": "Take Over Madrid: previews",
+          "cid": "QmTKia8SQ54955Z3nTrPD3723DcbeMDAUdxWK9eKNURjPV",
+          "bytes": 43584960,
+          "files": 7
+        },
+        {
+          "label": "Take Over Madrid: metadata",
+          "cid": "QmTToGGTqEvZLAenkx76bR98w6Ma1cgpjExFUvko1WGdVw",
+          "bytes": 17290,
+          "files": 7
+        }
+      ]
     }
   ]
 }
