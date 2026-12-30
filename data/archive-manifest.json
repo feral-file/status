@@ -3,7 +3,7 @@
   "description": "Copies of the artworks and records Feral File preserves, and the contracts Feral File deployed. Each copy has a content identifier (CID), an address made from its files' contents, which IPFS software uses to check that what it downloads matches; each contract is listed by its address. Anyone can keep a copy by pinning a CID, and every independent copy helps preserve the works. Published by Feral File; the Feral File Archive Registry on Ethereum records which version of this document is current.",
   "schema_version": 1,
   "site": "https://feralfile.com/archive",
-  "data_as_of": "2026-12-29T00:00:00Z",
+  "data_as_of": "2026-12-30T00:00:00Z",
   "registry": {
     "chain": "eip155:1",
     "address": "0x9aF574cafe2C14161DEC1eAC11F7F2c281fCa34e",
@@ -4015,6 +4015,142 @@
           "label": "WETWARE: sale record",
           "cid": "bafkreibszt44odz5mrzbdwrmoyxtmdgya6ua2eddprfmzas2g3f6nkxtcy",
           "bytes": 87441,
+          "files": 1
+        }
+      ]
+    },
+    {
+      "id": "partner-and-event-editions",
+      "description": "Editions Feral File minted for a partner or an event, in exhibitions that never had a page on feralfile.com. Each CID holds one series as a DP-1 playlist signed by Feral File: every edition with its token and its media. Issuer is who the edition was made for.",
+      "items": [
+        {
+          "series_id": "abd875bc-27cf-4428-abc5-eb8cd10b4d6f",
+          "title": "Scattered Limbs (Monument 01) (2022)",
+          "artist": "Peter Burr",
+          "exhibition": "Scattered Limbs (Monument 01)",
+          "issuer": "Feral File",
+          "editions": 335,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/abd875bc-27cf-4428-abc5-eb8cd10b4d6f",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeifeqfiirdmf6ybkete5ptzbcivkozl6ixwhxm2x4ecghi5kayckwi",
+          "bytes": 382617,
+          "files": 1
+        },
+        {
+          "series_id": "6003fcae-eeea-49bf-8c45-11658cf8e2d5",
+          "title": "Ma'Dear (2022)",
+          "artist": "Stephanie Dinkins",
+          "exhibition": "MoMA R&D Salon 40: The Third Web",
+          "issuer": "MoMA",
+          "editions": 501,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/6003fcae-eeea-49bf-8c45-11658cf8e2d5",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeicp3vrlodqlthg3zxep5qn77huokibn4mtjd3dlsl7pshalihvszy",
+          "bytes": 595951,
+          "files": 1
+        },
+        {
+          "series_id": "32e21b81-70a7-4e87-ac7f-8261ef933cb5",
+          "title": "A Look of Sheer Delight (2022)",
+          "artist": "Aleksandra Jovanić",
+          "exhibition": "Luxembourg Art Week",
+          "issuer": "Luxembourg Art Week",
+          "editions": 601,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/32e21b81-70a7-4e87-ac7f-8261ef933cb5",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeidxahbmrlb36uc2h4ynbudv463stn3uickbkwzv3m7hyvlkwajgli",
+          "bytes": 736768,
+          "files": 1
+        },
+        {
+          "series_id": "75a4bb42-ed8d-4d81-b813-48219378fabd",
+          "title": "Culture3 x TED in Vancouver (2023)",
+          "artist": "Culture3",
+          "exhibition": "Culture3 x TED",
+          "issuer": "Culture3",
+          "editions": 502,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/75a4bb42-ed8d-4d81-b813-48219378fabd",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeiajejahmgoejwusnotakw4c3d4ofg54lkvg55z53ij4r7runbcrmi",
+          "bytes": 627977,
+          "files": 1
+        },
+        {
+          "series_id": "dc63c16e-b5df-4fd2-a000-5ecef1b4579e",
+          "title": "Melody Figment No. 002: Oscillation to the Edge of Eternity (2023)",
+          "artist": "MF Dynamics",
+          "exhibition": "Melody Figments - Oscillation to the Edge",
+          "issuer": "MF Dynamics",
+          "editions": 102,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/dc63c16e-b5df-4fd2-a000-5ecef1b4579e",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreiejq3isapbwzpyv7j6fnwrjztqm55oicfwzmfnxatmasy3mydlefm",
+          "bytes": 129859,
+          "files": 1
+        },
+        {
+          "series_id": "94fdff68-0e4f-41a6-bd17-3c848cb6ed76",
+          "title": "Portland Vase NFT (2023)",
+          "artist": "Wedgwood",
+          "exhibition": "Wedgwood Portland Vase",
+          "issuer": "Wedgwood",
+          "editions": 300,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/94fdff68-0e4f-41a6-bd17-3c848cb6ed76",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafybeia46gw2ysm7ng7ls3q5strszsbmhd7nt64cjfj5qnmymi2j3slgqu",
+          "bytes": 321201,
+          "files": 1
+        },
+        {
+          "series_id": "bcec63a9-d1a8-44d9-b15f-d6f7e2c27c23",
+          "title": "Third World: The Bottom Dimension - FUNFUN: LOOK AWAY (2023)",
+          "artist": "Gabriel Massan and Serpentine",
+          "exhibition": "Third World: The Bottom Dimension - FUNFUN: LOOK AWAY",
+          "issuer": "Serpentine",
+          "editions": 501,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/bcec63a9-d1a8-44d9-b15f-d6f7e2c27c23",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafybeiecwnayahosfhsfq42iqvnb4ytrjc2svgvtmyasqyw72liodihtq4",
+          "bytes": 626366,
+          "files": 1
+        },
+        {
+          "series_id": "d80846db-92be-4351-b66d-b8956c67e76b",
+          "title": "Inaugural SuperBridge Summit (2023)",
+          "artist": "Superbridge Council",
+          "exhibition": "SuperBridge Summit Dubai",
+          "issuer": "Superbridge Council",
+          "editions": 200,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/d80846db-92be-4351-b66d-b8956c67e76b",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreicsgibjgwnl6qsdqndifnvzl3dzadmnodsu5q7tzl3sqgtjh4huku",
+          "bytes": 212070,
+          "files": 1
+        },
+        {
+          "series_id": "f0f2f42e-d24f-44a2-85a1-4d85aa84c9ee",
+          "title": "DATALAND: Rainforest – WEF 2024 Memento (2024)",
+          "artist": "Refik Anadol",
+          "exhibition": "DATALAND: Rainforest – WEF 2024 Memento",
+          "issuer": "The World Economic Forum - Arts and Culture",
+          "editions": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/f0f2f42e-d24f-44a2-85a1-4d85aa84c9ee",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreif3bil7f7u5ggmbq4hfsmfvjps3ngr3tp5r5lzpfvsgb7xbxyv5rq",
+          "bytes": 6890,
+          "files": 1
+        },
+        {
+          "series_id": "ca218535-7f82-4826-bf9f-4580ee256dd9",
+          "title": "Memento Structures of Being Mapping Poster (2024)",
+          "artist": "Casa Batlló",
+          "exhibition": "Memento Structures of Being Mapping",
+          "issuer": "Casa Batlló",
+          "editions": 7001,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/ca218535-7f82-4826-bf9f-4580ee256dd9",
+          "signed_at": "2026-12-30T08:04:24Z",
+          "cid": "bafybeihfazevi3jnkvccej6ftiypobrtgtjjcnqn2nduckkyhkybbycvci",
+          "bytes": 7388688,
           "files": 1
         }
       ]

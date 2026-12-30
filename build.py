@@ -590,6 +590,11 @@ SALE_RECORD_TEXT = (
     "recorded, reconstructed from what survives. Each file states how it "
     "was reconstructed, how to check it and what is missing."
 )
+PARTNER_EDITIONS_TEXT = (
+    " It holds, too, ten series Feral File minted for partners and events, in "
+    "exhibitions that never had a page on feralfile.com: each as a playlist "
+    "signed by Feral File that lists every edition with its token and its media."
+)
 
 
 def registry_paragraph(registry):
@@ -597,7 +602,7 @@ def registry_paragraph(registry):
         return ("The archival copies above are being anchored on Ethereum; "
                 "the registry address will be published here.")
     a = registry["address"]
-    sales = SALE_RECORD_TEXT if registry["version"] >= SALE_RECORD_VERSION else ""
+    sales = SALE_RECORD_TEXT + PARTNER_EDITIONS_TEXT if registry["version"] >= SALE_RECORD_VERSION else ""
     return (
         f'The archival copies above are indexed by the Feral File Archive '
         f'manifest, whose current IPFS CID is recorded on Ethereum in the '
@@ -1174,7 +1179,7 @@ def build_markdown(bucket3, census, exhibitions, updates, generated_at, registry
             f"{registry['manifest_cid']} (version {registry['version']}, published "
             f"{registry['published']}). Ethereum records which manifest is current; "
             f"the manifest and copies stay available only while pinned."
-            f"{SALE_RECORD_TEXT if registry['version'] >= SALE_RECORD_VERSION else ''}"
+            f"{SALE_RECORD_TEXT + PARTNER_EDITIONS_TEXT if registry['version'] >= SALE_RECORD_VERSION else ''}"
             f" The works' "
             f"own token references do not yet point at these copies."
         )
