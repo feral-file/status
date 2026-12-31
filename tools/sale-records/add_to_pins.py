@@ -54,7 +54,7 @@ def main() -> None:
         "note": (f"DRAFT for version 5. Collections of {previous.name} unchanged, plus sale-records "
                  f"({len(items)} files, feral-file/feral-file#3568). The sale-record files were pinned on the "
                  "archival node (prod-02) on 2026-12-29: each returned the CID listed here, read back byte for "
-                 "byte, and was fetched again through ipfs.feralfile.com. They are not yet on a second node. "
+                 "byte, and was fetched again through ipfs.feralfile.com. "
                  "Version 5 still waits for the partner and event editions "
                  "(feral-file/feral-file#3565, #3614). Do not sign a manifest built from this file."),
         "collections": collections,

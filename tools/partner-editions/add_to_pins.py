@@ -80,14 +80,15 @@ def main() -> None:
     out = DATA / f"archive_pins_{date}.json"
     out.write_text(json.dumps({
         "as_of": date,
-        "note": ("DRAFT for version 5. Version 4's collections unchanged, plus sale-records "
+        "note": ("Inputs for version 5. Version 4's collections unchanged, plus sale-records "
                  "(feral-file/feral-file#3568), partner-and-event-editions and exhibition-annexes "
                  "(feral-file/feral-file#3565) and aorist-completions (feral-file/feral-file#3614). The "
                  "sale-record files were pinned on the archival node (prod-02) on 2026-12-29 and the signed "
                  "playlists on 2026-12-30: each returned the CID listed here, read back byte for byte, and was "
                  "fetched again through ipfs.feralfile.com. The aorist-completions CIDs were already pinned "
-                 "there (checked with pin ls on 2026-12-30). None of these is on a second node yet. Do not "
-                 "sign a manifest built from this file until they are."),
+                 "there (checked with pin ls on 2026-12-30). The archival node is the one IPFS node that holds "
+                 "them; the second-node co-pin was dropped from the runbook on 2026-12-30 "
+                 "(feral-file/feral-file#3614)."),
         "collections": collections,
     }, indent=1, ensure_ascii=False) + "\n")
     print(out, len(items), "playlists,", sum(i["editions"] for i in items), "editions,", sum(i["bytes"] for i in items), "bytes")

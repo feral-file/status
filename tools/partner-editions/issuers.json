@@ -2,7 +2,7 @@
  "about": "The partner and event editions (feral-file/feral-file#3565): series Feral File minted for a partner or an event, in exhibitions that never had a page on the site. `issuer` is who the edition was made for, as the series' own record states it (`metadata.gifter`), read from the production database on 2026-12-30.",
  "series": [
   {"series_id": "abd875bc-27cf-4428-abc5-eb8cd10b4d6f", "exhibition": "Scattered Limbs (Monument 01)", "issuer": "Feral File"},
-  {"series_id": "6003fcae-eeea-49bf-8c45-11658cf8e2d5", "exhibition": "MoMA R&D Salon 40: The Third Web", "issuer": "MoMA"},
+  {"series_id": "6003fcae-eeea-49bf-8c45-11658cf8e2d5", "exhibition": "MoMA R&D Salon 40: The Third Web", "issuer": "MoMA R&D"},
   {"series_id": "32e21b81-70a7-4e87-ac7f-8261ef933cb5", "exhibition": "Luxembourg Art Week", "issuer": "Luxembourg Art Week"},
   {"series_id": "75a4bb42-ed8d-4d81-b813-48219378fabd", "exhibition": "Culture3 x TED", "issuer": "Culture3"},
   {"series_id": "dc63c16e-b5df-4fd2-a000-5ecef1b4579e", "exhibition": "Melody Figments - Oscillation to the Edge", "issuer": "MF Dynamics"},
