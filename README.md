@@ -158,8 +158,12 @@ Updating later (a revision):
 2. Drop the new inputs into `data/` (`archive_pins_<date>.json` for anything
    beyond the Bitmark-era series; the builder takes the newest by name),
    rebuild, `ipfs add -Q --cid-version 1` on the archival node (prod-02,
-   through the tunnel; `tools/ipfs-pin/README.md`) and on a second node
-   (Sean's laptop co-pin); the two CIDs must match.
+   through the tunnel; `tools/ipfs-pin/README.md`); the CID it returns must
+   equal the one computed locally with `--only-hash`. prod-02 is the one IPFS
+   node: the second-node co-pin was dropped on 2026-12-30
+   (feral-file/feral-file#3614), so the copies off that node are its
+   scheduled S3 Glacier Deep Archive export and, for the manifest and the
+   JSON records, git.
 3. Independent byte check before signing: public gateways (ipfs.io,
    dweb.link) have refused all fetches since 2026-09 ("service worker
    gateway only"), and with ff-pin-1 retired there is no third node, so the

@@ -1,0 +1,59 @@
+{
+ "about": "Andrés Reisinger's three Aorist completions: works Feral File minted on Ethereum on 2024-10-30 at the artist's request, completing two Aorist releases (Garden of Impatience completes Breathing Language; Take Over Miami and Take Over Madrid complete Take Over). The CIDs are the ones Sean pinned on the archival node and listed in feral-file/feral-file#3614 on 2026-11-17. `bytes` and `files` were read from the node on 2026-12-30: the files under each CID and the sum of their sizes.",
+ "items": [
+  {
+   "label": "Garden of Impatience: metadata",
+   "cid": "QmRNbt9MnEsHFszM28wWu89GAHRhqi62P6GE8nsz77hib3",
+   "bytes": 2112,
+   "files": 1
+  },
+  {
+   "label": "Garden of Impatience: video",
+   "cid": "QmXwTwAdtzxCMc8ZRVkLHfcmbTetQba2yUqXX41CrXYVP3",
+   "bytes": 154815167,
+   "files": 1
+  },
+  {
+   "label": "Garden of Impatience: still",
+   "cid": "QmT5TJNaSPffmPq4oJFXTTYSyJHgUZPDMEuttX5WaQMD7w",
+   "bytes": 4366807,
+   "files": 1
+  },
+  {
+   "label": "Take Over Miami: files",
+   "cid": "QmUzAtuuR8iKm3GdHnFTSn6tVww8Hgd9YtUuLCe52VGThT",
+   "bytes": 3298620256,
+   "files": 28
+  },
+  {
+   "label": "Take Over Miami: previews",
+   "cid": "QmZC5UQs8ixf2qv4UpSTjpD8RWNkGC1yHHjjUVtvof6JSM",
+   "bytes": 125366135,
+   "files": 28
+  },
+  {
+   "label": "Take Over Miami: metadata",
+   "cid": "QmZrCP6F96JBz1xcwCh1vbwZgDLS5DRiQmV1UQ9wLWBqQM",
+   "bytes": 53170,
+   "files": 28
+  },
+  {
+   "label": "Take Over Madrid: files",
+   "cid": "QmQuzaBAjE3ZsMcAXrmc1MzdbcXrerBVbmTSQmEstvXt7a",
+   "bytes": 807867880,
+   "files": 7
+  },
+  {
+   "label": "Take Over Madrid: previews",
+   "cid": "QmTKia8SQ54955Z3nTrPD3723DcbeMDAUdxWK9eKNURjPV",
+   "bytes": 43584960,
+   "files": 7
+  },
+  {
+   "label": "Take Over Madrid: metadata",
+   "cid": "QmTToGGTqEvZLAenkx76bR98w6Ma1cgpjExFUvko1WGdVw",
+   "bytes": 17290,
+   "files": 7
+  }
+ ]
+}

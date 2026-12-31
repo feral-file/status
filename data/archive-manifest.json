@@ -3,13 +3,13 @@
   "description": "Copies of the artworks and records Feral File preserves, and the contracts Feral File deployed. Each copy has a content identifier (CID), an address made from its files' contents, which IPFS software uses to check that what it downloads matches; each contract is listed by its address. Anyone can keep a copy by pinning a CID, and every independent copy helps preserve the works. Published by Feral File; the Feral File Archive Registry on Ethereum records which version of this document is current.",
   "schema_version": 1,
   "site": "https://feralfile.com/archive",
-  "data_as_of": "2026-11-15T00:00:00Z",
+  "data_as_of": "2026-12-30T00:00:00Z",
   "registry": {
     "chain": "eip155:1",
     "address": "0x9aF574cafe2C14161DEC1eAC11F7F2c281fCa34e",
     "runtime_code_hash": "0x34c949097393ef69b6cdea3452634b9b0953f15c93cc71bab6ffe6dde5e87d28"
   },
-  "previous_manifest": "bafkreihf3f3noournpkzz2ngnrb6hqg35pbm66dtofzmpktswhtvikbjqm",
+  "previous_manifest": "bafkreidqfe6zjz5e74m7rrhxumqiayxc4wk5a2ketmoh7ai7ixtioaqk7q",
   "collections": [
     {
       "id": "bitmark-era-series",
@@ -3758,6 +3758,592 @@
           "label": "Feral File TzSafe (2-of-3 multisig vault)",
           "deployed": "2026-07-14",
           "deployer": "tz1af6xXFXVZnttqpVjnwFdza6g8LKUiT25K"
+        }
+      ]
+    },
+    {
+      "id": "sale-records",
+      "description": "Reconstructed records of what works sold for through Feral File in sales that no blockchain recorded: for each sale its price, time, buyer and seller, and the transaction that moved each edition. Each CID holds one exhibition's file, which states how it was reconstructed and what is missing.",
+      "items": [
+        {
+          "exhibition": "bloomcore-wqy",
+          "label": "BLOOMCORE: sale record",
+          "cid": "bafkreidrfehgurqc43cp64urjl2tla2oyn4n3fyezvzuc66zhrfmvwjxwq",
+          "bytes": 14010,
+          "files": 1
+        },
+        {
+          "exhibition": "boom-town-frt",
+          "label": "BOOM TOWN: sale record",
+          "cid": "bafkreihnnbag3n7j3btqc47fs6arzgw2za4hedqcepyovvygtvfp25plte",
+          "bytes": 148632,
+          "files": 1
+        },
+        {
+          "exhibition": "boom-town-fyu",
+          "label": "BOOM TOWN: sale record",
+          "cid": "bafkreibdumxvhc7micexzaiaimfvijpvzgtpd6jbvoazutu27sxd5ogmie",
+          "bytes": 5619,
+          "files": 1
+        },
+        {
+          "exhibition": "chain-reaction-tan",
+          "label": "Chain Reaction: sale record",
+          "cid": "bafkreiadouqa6t5rdundvn5zhpc7kmuav6fke5pg7m5mansdsdxa26cwra",
+          "bytes": 200648,
+          "files": 1
+        },
+        {
+          "exhibition": "colors-of-noise-gwo",
+          "label": "COLORS OF NOISE: sale record",
+          "cid": "bafkreiezgegmpxec4ovseem6rgyw4wnwkoykbp6s2t43eau373kvdki6oy",
+          "bytes": 45834,
+          "files": 1
+        },
+        {
+          "exhibition": "doppelganger-jgz",
+          "label": "Doppelganger: sale record",
+          "cid": "bafkreicooczj2heyw7u7jewywl7ehx5r37uf5bsoqzjinwtt6wbw4gifga",
+          "bytes": 97052,
+          "files": 1
+        },
+        {
+          "exhibition": "ecotone-swo",
+          "label": "Ecotone: sale record",
+          "cid": "bafkreih5hyh36zl77fwpdbn62zxxhjefwvkjidnxkfiw6whetgcus3qcaa",
+          "bytes": 78077,
+          "files": 1
+        },
+        {
+          "exhibition": "feralverse-1qa",
+          "label": "FeralVerse: sale record",
+          "cid": "bafkreib3klsfzbrv4skx7idczpqlnoobafcgcize3g7wepgn23qahcfnna",
+          "bytes": 152712,
+          "files": 1
+        },
+        {
+          "exhibition": "field-guide-sss",
+          "label": "Field Guide: sale record",
+          "cid": "bafybeic7hk2rtazfbkpiefgymqzux2mizgli3xlqc3qrhwiuhhbkul5b4u",
+          "bytes": 574183,
+          "files": 1
+        },
+        {
+          "exhibition": "for-your-eyes-only-qpg",
+          "label": "For Your Eyes Only: sale record",
+          "cid": "bafybeihp6vnvc6xkovvje62gh7u2me47jmfghxdles7a7mc2p4tj7ibiqq",
+          "bytes": 537849,
+          "files": 1
+        },
+        {
+          "exhibition": "fragments-of-a-hologram-rose-liz",
+          "label": "Fragments of a Hologram Rose: sale record",
+          "cid": "bafybeifv5tiqqm5je6jpv5d2qoaxgvwvab22vd33gethjgj4nen2xgyctm",
+          "bytes": 576285,
+          "files": 1
+        },
+        {
+          "exhibition": "gamma-mev",
+          "label": "gämma: sale record",
+          "cid": "bafkreigozoeje5gbklwjmz7bqycvd3oqh7f56gx5omkxamr3qkxq7wpsfy",
+          "bytes": 36286,
+          "files": 1
+        },
+        {
+          "exhibition": "graph-eg6",
+          "label": "–GRAPH: sale record",
+          "cid": "bafkreiaalhpred624rhjxwkzxqwzo5wv4elv5ilkebsxpczuk4l6h3vk3a",
+          "bytes": 95811,
+          "files": 1
+        },
+        {
+          "exhibition": "gray-matter-dn1",
+          "label": "Gray Matter: sale record",
+          "cid": "bafkreicjp5fiduo4nz26kxqanbp2nfmtpvkmwpfpfnrhcnspuyg3twp22a",
+          "bytes": 33803,
+          "files": 1
+        },
+        {
+          "exhibition": "han-riverside-9tn",
+          "label": "Han Riverside: sale record",
+          "cid": "bafkreigizvp2uvnuyrch33qpbjvtybyrh6ekkzjkw2bwu5s4bg2drrm6tq",
+          "bytes": 10778,
+          "files": 1
+        },
+        {
+          "exhibition": "harbingers-vgb",
+          "label": "Harbingers: sale record",
+          "cid": "bafkreiesp3ahwp5npp3jsj4p4hsu5esyiiypfqanycoxza2f7htplj4w5i",
+          "bytes": 163508,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "label": "I KNOW – On the aesthetic of truth: sale record",
+          "cid": "bafkreiexpkdae2mm4dmneqlepolth3wtld34b7rr7ripk3huahwe2olke4",
+          "bytes": 51880,
+          "files": 1
+        },
+        {
+          "exhibition": "in-visible-419",
+          "label": "In/Visible: sale record",
+          "cid": "bafkreigdcx6rowsoz6uleqqrjftpfafnnffykxd2buahs77adzilqa72ei",
+          "bytes": 122918,
+          "files": 1
+        },
+        {
+          "exhibition": "infinite-entropy-xhj",
+          "label": "Infinite Entropy: sale record",
+          "cid": "bafkreiat23pmrmra3ql7rpkvhp7qwv6xguac4a4ldkyrf6nyq77un2w6ou",
+          "bytes": 34996,
+          "files": 1
+        },
+        {
+          "exhibition": "instructions-follow-f1c",
+          "label": "Instructions Follow: sale record",
+          "cid": "bafybeigurcjtggsmexlfp6dzx3igqysqupdnlnouafo6wucwfzmmcjkpbq",
+          "bytes": 501589,
+          "files": 1
+        },
+        {
+          "exhibition": "leemullican-pcx-ff8",
+          "label": "LeeMullican.PCX: sale record",
+          "cid": "bafkreietybx6alel7klnjmoh67dcmzdqwlej53efv4b3yeyoie3jxxlxdy",
+          "bytes": 138658,
+          "files": 1
+        },
+        {
+          "exhibition": "material-wonderland-ufx",
+          "label": "Material Wonderland: sale record",
+          "cid": "bafkreihlngswxow2zqdf5jvriz37uxqhyehcmket27swpkdumkzh4fkryu",
+          "bytes": 81197,
+          "files": 1
+        },
+        {
+          "exhibition": "on-screen-presence-kpb",
+          "label": "On Screen Presence: sale record",
+          "cid": "bafkreia4gyutf3eewghgkaoletl2oeqct5d5d3tfnszypjdft2lkh3dxaq",
+          "bytes": 253697,
+          "files": 1
+        },
+        {
+          "exhibition": "p1x3l-n36",
+          "label": "P1×3L: sale record",
+          "cid": "bafkreichisuxht7fdvykcgsrmltfl4bgztxuq63d3amzeuqlaricjylk6u",
+          "bytes": 224896,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "label": "Peer to Peer: sale record",
+          "cid": "bafybeidazl2uvjcxjuqgldj4zvr7f3zjtus76kcq7qkm4alsesyuloavfm",
+          "bytes": 589927,
+          "files": 1
+        },
+        {
+          "exhibition": "polyarrythmia-dbb",
+          "label": "Polyarrythmia: sale record",
+          "cid": "bafybeibfu4zazdacfifi2su3g5d7o2uudowdo3bnh3fjbtgqhog6ixy4hq",
+          "bytes": 434734,
+          "files": 1
+        },
+        {
+          "exhibition": "primordium-i8m",
+          "label": "Primordium: sale record",
+          "cid": "bafkreiha3fkwmlumydyhkgf5fbebyx2tmv56tgtexzyntcxhmzd6grdbwm",
+          "bytes": 116912,
+          "files": 1
+        },
+        {
+          "exhibition": "reflections-in-the-water-9ov",
+          "label": "Reflections in the Water: sale record",
+          "cid": "bafybeihcc62jki4e7uuflp3n6nfq7u3wdlezqagp6oarosz4iw6ieco4ry",
+          "bytes": 649154,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "label": "Simulation Sketchbook: Works in Process: sale record",
+          "cid": "bafybeibdt4gqrq755ydlw576nsfxs2hk66tletotcn6rgdstwwz2waiety",
+          "bytes": 409939,
+          "files": 1
+        },
+        {
+          "exhibition": "smooth-f3y",
+          "label": "Smooth: sale record",
+          "cid": "bafkreiaosjwtnfjpnia4odkumdgzbvxdcvo5bfezpg2cuj6aumbr2ekf6y",
+          "bytes": 16291,
+          "files": 1
+        },
+        {
+          "exhibition": "social-codes-pcl",
+          "label": "Social Codes: sale record",
+          "cid": "bafybeifkcposiqhccsnbqoaxg54xcpnoxjgtpuz4fxigtlfrt2uiv22jhy",
+          "bytes": 454284,
+          "files": 1
+        },
+        {
+          "exhibition": "ten-whistlegraphs-thv",
+          "label": "Ten Whistlegraphs: sale record",
+          "cid": "bafkreiemjmdujo2f5gmfoaruwikh3bcqpfklo6rigqeus7he5gyc4tkdxe",
+          "bytes": 37016,
+          "files": 1
+        },
+        {
+          "exhibition": "the-bardo-unpacking-the-real-a2j",
+          "label": "The Bardo: Unpacking the Real: sale record",
+          "cid": "bafybeicpqt3sq2ms2qgsiw4gwcw2t2a5emgwumiestrh6gheylkk6m3rmq",
+          "bytes": 795817,
+          "files": 1
+        },
+        {
+          "exhibition": "the-long-cut-bqv",
+          "label": "The Long Cut: sale record",
+          "cid": "bafybeicfkvpag7spzv46r4ic7bkfczrtjlzidpjj5ya5vnx2oq6v2umas4",
+          "bytes": 325384,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "label": "Unsupervised: sale record",
+          "cid": "bafybeic72lyxkl5l56u3zqbbh5xf54wftrb4xrkmq353m57givbxbapndy",
+          "bytes": 6041062,
+          "files": 1
+        },
+        {
+          "exhibition": "wetware-tkl",
+          "label": "WETWARE: sale record",
+          "cid": "bafkreibszt44odz5mrzbdwrmoyxtmdgya6ua2eddprfmzas2g3f6nkxtcy",
+          "bytes": 87441,
+          "files": 1
+        }
+      ]
+    },
+    {
+      "id": "partner-and-event-editions",
+      "description": "Editions Feral File minted for a partner or an event, in exhibitions that never had a page on feralfile.com. Each CID holds one series as a DP-1 playlist signed by Feral File: every edition with its token and its media. Issuer is who the edition was made for.",
+      "items": [
+        {
+          "series_id": "abd875bc-27cf-4428-abc5-eb8cd10b4d6f",
+          "title": "Scattered Limbs (Monument 01) (2022)",
+          "artist": "Peter Burr",
+          "exhibition": "Scattered Limbs (Monument 01)",
+          "issuer": "Feral File",
+          "editions": 335,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/abd875bc-27cf-4428-abc5-eb8cd10b4d6f",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeifeqfiirdmf6ybkete5ptzbcivkozl6ixwhxm2x4ecghi5kayckwi",
+          "bytes": 382617,
+          "files": 1
+        },
+        {
+          "series_id": "6003fcae-eeea-49bf-8c45-11658cf8e2d5",
+          "title": "Ma'Dear (2022)",
+          "artist": "Stephanie Dinkins",
+          "exhibition": "MoMA R&D Salon 40: The Third Web",
+          "issuer": "MoMA R&D",
+          "editions": 501,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/6003fcae-eeea-49bf-8c45-11658cf8e2d5",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeicp3vrlodqlthg3zxep5qn77huokibn4mtjd3dlsl7pshalihvszy",
+          "bytes": 595951,
+          "files": 1
+        },
+        {
+          "series_id": "32e21b81-70a7-4e87-ac7f-8261ef933cb5",
+          "title": "A Look of Sheer Delight (2022)",
+          "artist": "Aleksandra Jovanić",
+          "exhibition": "Luxembourg Art Week",
+          "issuer": "Luxembourg Art Week",
+          "editions": 601,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/32e21b81-70a7-4e87-ac7f-8261ef933cb5",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeidxahbmrlb36uc2h4ynbudv463stn3uickbkwzv3m7hyvlkwajgli",
+          "bytes": 736768,
+          "files": 1
+        },
+        {
+          "series_id": "75a4bb42-ed8d-4d81-b813-48219378fabd",
+          "title": "Culture3 x TED in Vancouver (2023)",
+          "artist": "Culture3",
+          "exhibition": "Culture3 x TED",
+          "issuer": "Culture3",
+          "editions": 502,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/75a4bb42-ed8d-4d81-b813-48219378fabd",
+          "signed_at": "2026-12-30T08:04:21Z",
+          "cid": "bafybeiajejahmgoejwusnotakw4c3d4ofg54lkvg55z53ij4r7runbcrmi",
+          "bytes": 627977,
+          "files": 1
+        },
+        {
+          "series_id": "dc63c16e-b5df-4fd2-a000-5ecef1b4579e",
+          "title": "Melody Figment No. 002: Oscillation to the Edge of Eternity (2023)",
+          "artist": "MF Dynamics",
+          "exhibition": "Melody Figments - Oscillation to the Edge",
+          "issuer": "MF Dynamics",
+          "editions": 102,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/dc63c16e-b5df-4fd2-a000-5ecef1b4579e",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreiejq3isapbwzpyv7j6fnwrjztqm55oicfwzmfnxatmasy3mydlefm",
+          "bytes": 129859,
+          "files": 1
+        },
+        {
+          "series_id": "94fdff68-0e4f-41a6-bd17-3c848cb6ed76",
+          "title": "Portland Vase NFT (2023)",
+          "artist": "Wedgwood",
+          "exhibition": "Wedgwood Portland Vase",
+          "issuer": "Wedgwood",
+          "editions": 300,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/94fdff68-0e4f-41a6-bd17-3c848cb6ed76",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafybeia46gw2ysm7ng7ls3q5strszsbmhd7nt64cjfj5qnmymi2j3slgqu",
+          "bytes": 321201,
+          "files": 1
+        },
+        {
+          "series_id": "bcec63a9-d1a8-44d9-b15f-d6f7e2c27c23",
+          "title": "Third World: The Bottom Dimension - FUNFUN: LOOK AWAY (2023)",
+          "artist": "Gabriel Massan and Serpentine",
+          "exhibition": "Third World: The Bottom Dimension - FUNFUN: LOOK AWAY",
+          "issuer": "Serpentine",
+          "editions": 501,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/bcec63a9-d1a8-44d9-b15f-d6f7e2c27c23",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafybeiecwnayahosfhsfq42iqvnb4ytrjc2svgvtmyasqyw72liodihtq4",
+          "bytes": 626366,
+          "files": 1
+        },
+        {
+          "series_id": "d80846db-92be-4351-b66d-b8956c67e76b",
+          "title": "Inaugural SuperBridge Summit (2023)",
+          "artist": "Superbridge Council",
+          "exhibition": "SuperBridge Summit Dubai",
+          "issuer": "Superbridge Council",
+          "editions": 200,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/d80846db-92be-4351-b66d-b8956c67e76b",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreicsgibjgwnl6qsdqndifnvzl3dzadmnodsu5q7tzl3sqgtjh4huku",
+          "bytes": 212070,
+          "files": 1
+        },
+        {
+          "series_id": "f0f2f42e-d24f-44a2-85a1-4d85aa84c9ee",
+          "title": "DATALAND: Rainforest – WEF 2024 Memento (2024)",
+          "artist": "Refik Anadol",
+          "exhibition": "DATALAND: Rainforest – WEF 2024 Memento",
+          "issuer": "The World Economic Forum - Arts and Culture",
+          "editions": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/f0f2f42e-d24f-44a2-85a1-4d85aa84c9ee",
+          "signed_at": "2026-12-30T08:04:22Z",
+          "cid": "bafkreif3bil7f7u5ggmbq4hfsmfvjps3ngr3tp5r5lzpfvsgb7xbxyv5rq",
+          "bytes": 6890,
+          "files": 1
+        },
+        {
+          "series_id": "ca218535-7f82-4826-bf9f-4580ee256dd9",
+          "title": "Memento Structures of Being Mapping Poster (2024)",
+          "artist": "Casa Batlló",
+          "exhibition": "Memento Structures of Being Mapping",
+          "issuer": "Casa Batlló",
+          "editions": 7001,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/ca218535-7f82-4826-bf9f-4580ee256dd9",
+          "signed_at": "2026-12-30T08:04:24Z",
+          "cid": "bafybeihfazevi3jnkvccej6ftiypobrtgtjjcnqn2nduckkyhkybbycvci",
+          "bytes": 7388688,
+          "files": 1
+        }
+      ]
+    },
+    {
+      "id": "exhibition-annexes",
+      "description": "Editions Feral File minted around one of its own exhibitions, such as mementos, catalogs and the works given for burned editions, shown as sections of that exhibition's page. Each CID holds one DP-1 playlist signed by Feral File: an exhibition's own playlist, which names its sections, or one section's playlist, which names its series. A section's entry names its exhibition's playlist as `parent`.",
+      "items": [
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "exhibition",
+          "label": "Unsupervised",
+          "playlist_id": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 13,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "signed_at": "2026-12-22T04:47:59Z",
+          "cid": "bafkreidcgf2sryt4blkjipah3mqda2dlffkkvca4lk6gw5dx6fxpfwzuyu",
+          "bytes": 56136,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "burn",
+          "label": "Unsupervised: Burn",
+          "playlist_id": "47974201-e54a-4036-a9db-2d7605cdfdc6",
+          "parent": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 3,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/47974201-e54a-4036-a9db-2d7605cdfdc6",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreidwtwtvk7gv7xauhxcucag4wuhxnr5frk3v5kuoov4cjqyqnn34pq",
+          "bytes": 13847,
+          "files": 1
+        },
+        {
+          "exhibition": "unsupervised-sla",
+          "kind": "mementos",
+          "label": "Unsupervised: Mementos",
+          "playlist_id": "f3c5f80b-356e-4efc-914c-c1a91d8f90fd",
+          "parent": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4",
+          "series": 7,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/f3c5f80b-356e-4efc-914c-c1a91d8f90fd",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreibxzv55e3hnx4e7cpikxj7l6o3ivmyxowhldrzqxrr5nfqcdlmfgq",
+          "bytes": 29272,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "kind": "exhibition",
+          "label": "Simulation Sketchbook: Works in Process",
+          "playlist_id": "51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "series": 11,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "signed_at": "2026-12-22T04:48:00Z",
+          "cid": "bafkreiflvurwttzogxjoq23wwxjmnonydk6sgv64bet2vb5iswjvizxlsm",
+          "bytes": 47137,
+          "files": 1
+        },
+        {
+          "exhibition": "simulation-sketchbook-works-in-process-ayk",
+          "kind": "catalog",
+          "label": "Simulation Sketchbook: Works in Process: Catalog",
+          "playlist_id": "62e07217-10d7-4f1f-92dc-c3e7e40ae236",
+          "parent": "51d0e820-df5b-45cb-ba4f-02b257197e2e",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/62e07217-10d7-4f1f-92dc-c3e7e40ae236",
+          "signed_at": "2026-12-23T08:24:16Z",
+          "cid": "bafkreicivhv75jwiy2sz5saw2ajzbg6ihpcs42it2bmy237iifjyiitz54",
+          "bytes": 5293,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "exhibition",
+          "label": "Peer to Peer",
+          "playlist_id": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 16,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "signed_at": "2026-12-22T04:48:00Z",
+          "cid": "bafkreicmxlohtpxh4t2ea3r5njx5tiaycaewfp4cjafqvutqyfedjna5c4",
+          "bytes": 102873,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "catalog",
+          "label": "Peer to Peer: Catalog",
+          "playlist_id": "254a6855-2e53-4a6d-944c-741e56fd0a40",
+          "parent": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/254a6855-2e53-4a6d-944c-741e56fd0a40",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreifbyj4x76wf4psun6f34nx65viqpk6av3txtwzodpic4uz5juuqlu",
+          "bytes": 6295,
+          "files": 1
+        },
+        {
+          "exhibition": "peer-to-peer-pjb",
+          "kind": "launch-party",
+          "label": "Peer to Peer: Launch Party",
+          "playlist_id": "4e6cb32f-68b8-4d0e-bbae-ca54a03bf636",
+          "parent": "c0b8f667-9597-4c44-89e0-a66ad0a42931",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/4e6cb32f-68b8-4d0e-bbae-ca54a03bf636",
+          "signed_at": "2026-12-23T08:24:15Z",
+          "cid": "bafkreigeh24urlzdwizul7wymh24ojaejgjf6ake7phsuddfmj4l2g3jga",
+          "bytes": 6844,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "kind": "exhibition",
+          "label": "I KNOW – On the aesthetic of truth",
+          "playlist_id": "c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "series": 10,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "signed_at": "2026-12-22T04:48:01Z",
+          "cid": "bafkreibcfunkcx6kdejgcj6bgvupqn55g2zqvpvsc4nerjs35ff5vmm4ca",
+          "bytes": 39671,
+          "files": 1
+        },
+        {
+          "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+          "kind": "memento",
+          "label": "I KNOW – On the aesthetic of truth: Memento",
+          "playlist_id": "2c4fed99-ad39-4051-845d-f976e268fb85",
+          "parent": "c43f4453-2f52-41a5-a005-6ae896f7dad4",
+          "series": 1,
+          "playlist": "https://feed.feralfile.com/api/v1/playlists/2c4fed99-ad39-4051-845d-f976e268fb85",
+          "signed_at": "2026-12-23T08:24:16Z",
+          "cid": "bafkreifjr3i5rxm22fb34pttgpigk52jl7erjku7w7nmxh2d34qavombbq",
+          "bytes": 6136,
+          "files": 1
+        }
+      ]
+    },
+    {
+      "id": "aorist-completions",
+      "description": "The media and metadata of three works by Andrés Reisinger that Feral File minted on Ethereum in October 2024 at the artist's request, completing two releases Aorist began: Garden of Impatience, Take Over Miami and Take Over Madrid. Each CID holds one part of one work, named in its label.",
+      "items": [
+        {
+          "label": "Garden of Impatience: metadata",
+          "cid": "QmRNbt9MnEsHFszM28wWu89GAHRhqi62P6GE8nsz77hib3",
+          "bytes": 2112,
+          "files": 1
+        },
+        {
+          "label": "Garden of Impatience: video",
+          "cid": "QmXwTwAdtzxCMc8ZRVkLHfcmbTetQba2yUqXX41CrXYVP3",
+          "bytes": 154815167,
+          "files": 1
+        },
+        {
+          "label": "Garden of Impatience: still",
+          "cid": "QmT5TJNaSPffmPq4oJFXTTYSyJHgUZPDMEuttX5WaQMD7w",
+          "bytes": 4366807,
+          "files": 1
+        },
+        {
+          "label": "Take Over Miami: files",
+          "cid": "QmUzAtuuR8iKm3GdHnFTSn6tVww8Hgd9YtUuLCe52VGThT",
+          "bytes": 3298620256,
+          "files": 28
+        },
+        {
+          "label": "Take Over Miami: previews",
+          "cid": "QmZC5UQs8ixf2qv4UpSTjpD8RWNkGC1yHHjjUVtvof6JSM",
+          "bytes": 125366135,
+          "files": 28
+        },
+        {
+          "label": "Take Over Miami: metadata",
+          "cid": "QmZrCP6F96JBz1xcwCh1vbwZgDLS5DRiQmV1UQ9wLWBqQM",
+          "bytes": 53170,
+          "files": 28
+        },
+        {
+          "label": "Take Over Madrid: files",
+          "cid": "QmQuzaBAjE3ZsMcAXrmc1MzdbcXrerBVbmTSQmEstvXt7a",
+          "bytes": 807867880,
+          "files": 7
+        },
+        {
+          "label": "Take Over Madrid: previews",
+          "cid": "QmTKia8SQ54955Z3nTrPD3723DcbeMDAUdxWK9eKNURjPV",
+          "bytes": 43584960,
+          "files": 7
+        },
+        {
+          "label": "Take Over Madrid: metadata",
+          "cid": "QmTToGGTqEvZLAenkx76bR98w6Ma1cgpjExFUvko1WGdVw",
+          "bytes": 17290,
+          "files": 7
         }
       ]
     }

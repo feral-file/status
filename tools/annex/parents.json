@@ -1,0 +1,21 @@
+{
+ "about": "The exhibitions whose signed playlist names annex sections (feral-file/feral-file#3565): editions Feral File minted around one of its own shows, kept in the database as exhibitions of their own and shown as sections of the parent's page. Only the parents are named here. Which sections each has is read from the parent's signed playlist (`satellites[]`), not stated in this file.",
+ "parents": [
+  {
+   "exhibition": "unsupervised-sla",
+   "playlist_id": "c3a9a760-80e8-4176-ac7d-8e38f302a7c4"
+  },
+  {
+   "exhibition": "simulation-sketchbook-works-in-process-ayk",
+   "playlist_id": "51d0e820-df5b-45cb-ba4f-02b257197e2e"
+  },
+  {
+   "exhibition": "peer-to-peer-pjb",
+   "playlist_id": "c0b8f667-9597-4c44-89e0-a66ad0a42931"
+  },
+  {
+   "exhibition": "i-know-on-the-aesthetic-of-truth-lqe",
+   "playlist_id": "c43f4453-2f52-41a5-a005-6ae896f7dad4"
+  }
+ ]
+}

@@ -581,11 +581,31 @@ def catalog_rows(exhibitions, census, bucket3):
     return rows
 
 
+# The sale record joined the manifest in version 5. Both sentences stay off the
+# page until data/published.json says that version is on chain.
+SALE_RECORD_VERSION = 5
+SALE_RECORD_TEXT = (
+    " The manifest also holds the sale record: one file per exhibition of "
+    "what works sold for through Feral File in sales that no blockchain "
+    "recorded, reconstructed from what survives. Each file states how it "
+    "was reconstructed, how to check it and what is missing."
+)
+PARTNER_EDITIONS_TEXT = (
+    " It holds, too, ten series Feral File minted for partners and events, in "
+    "exhibitions that never had a page on feralfile.com: each as a playlist "
+    "signed by Feral File that lists every edition with its token and its media. "
+    "The signed playlists of four exhibitions and of their sections are listed "
+    "as well, so the record of which mementos, catalogs and burn editions "
+    "belong to which exhibition does not depend on feralfile.com."
+)
+
+
 def registry_paragraph(registry):
     if not registry:
         return ("The archival copies above are being anchored on Ethereum; "
                 "the registry address will be published here.")
     a = registry["address"]
+    sales = SALE_RECORD_TEXT + PARTNER_EDITIONS_TEXT if registry["version"] >= SALE_RECORD_VERSION else ""
     return (
         f'The archival copies above are indexed by the Feral File Archive '
         f'manifest, whose current IPFS CID is recorded on Ethereum in the '
@@ -600,7 +620,7 @@ def registry_paragraph(registry):
         f'{registry["version"]}, published {registry["published"]}). What '
         f'this guarantees: Ethereum records which manifest is current; the '
         f'manifest and the copies stay available only while pinned, like '
-        f'everything on this page. A not-yet-migrated work\u2019s own token '
+        f'everything on this page.{sales} A not-yet-migrated work\u2019s own token '
         f'references do not point at these copies until its collector '
         f'migrates it \u2014 the swap writes them.'
     )
@@ -1161,7 +1181,9 @@ def build_markdown(bucket3, census, exhibitions, updates, generated_at, registry
             f"upgrade or destruction path). Current manifest: "
             f"{registry['manifest_cid']} (version {registry['version']}, published "
             f"{registry['published']}). Ethereum records which manifest is current; "
-            f"the manifest and copies stay available only while pinned. The works' "
+            f"the manifest and copies stay available only while pinned."
+            f"{SALE_RECORD_TEXT + PARTNER_EDITIONS_TEXT if registry['version'] >= SALE_RECORD_VERSION else ''}"
+            f" The works' "
             f"own token references do not yet point at these copies."
         )
     else:
@@ -1374,8 +1396,11 @@ def main():
     exhibitions = load_exhibitions()
     check_census_coverage(census, exhibitions)
     registry = load_registry()
+    # An entry marked "draft" describes a publication that has not happened
+    # yet. It stays out of the page and the feed until the mark is removed.
     updates = sorted(
-        json.loads((DATA / "updates.json").read_text()),
+        (u for u in json.loads((DATA / "updates.json").read_text())
+         if not u.get("draft")),
         key=lambda u: u["date"],
         reverse=True,
     )
